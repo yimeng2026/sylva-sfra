@@ -1,0 +1,117 @@
+{
+ "36226241": {
+  "label": "problematic",
+  "n_pairs": 38,
+  "fail_rate": 0.2632
+ },
+ "36245835": {
+  "label": "problematic",
+  "n_pairs": 4,
+  "fail_rate": 0.75
+ },
+ "36277008": {
+  "label": "problematic",
+  "n_pairs": 74,
+  "fail_rate": 0.5541
+ },
+ "36277012": {
+  "label": "problematic",
+  "n_pairs": 32,
+  "fail_rate": 0.6562
+ },
+ "36267318": {
+  "label": "problematic",
+  "n_pairs": 56,
+  "fail_rate": 0.1071
+ },
+ "36158127": {
+  "label": "problematic",
+  "n_pairs": 4,
+  "fail_rate": 1.0
+ },
+ "36158118": {
+  "label": "problematic",
+  "n_pairs": 8,
+  "fail_rate": 0.5
+ },
+ "36035303": {
+  "label": "problematic",
+  "n_pairs": 32,
+  "fail_rate": 0.4688
+ },
+ "36118833": {
+  "label": "problematic",
+  "n_pairs": 16,
+  "fail_rate": 0.0
+ },
+ "36105248": {
+  "label": "problematic",
+  "n_pairs": 24,
+  "fail_rate": 0.5833
+ },
+ "35979056": {
+  "label": "problematic",
+  "n_pairs": 60,
+  "fail_rate": 0.7667
+ },
+ "35983530": {
+  "label": "problematic",
+  "n_pairs": 6,
+  "fail_rate": 0.8333
+ },
+ "35959357": {
+  "label": "problematic",
+  "n_pairs": 72,
+  "fail_rate": 0.4861
+ },
+ "35966245": {
+  "label": "problematic",
+  "n_pairs": 18,
+  "fail_rate": 0.3889
+ },
+ "36238498": {
+  "label": "clean",
+  "n_pairs": 44,
+  "fail_rate": 0.8864
+ },
+ "35996694": {
+  "label": "clean",
+  "n_pairs": 48,
+  "fail_rate": 0.4583
+ },
+ "35991136": {
+  "label": "clean",
+  "n_pairs": 8,
+  "fail_rate": 0.125
+ },
+ "35959348": {
+  "label": "clean",
+  "n_pairs": 2,
+  "fail_rate": 0.0
+ },
+ "35707040": {
+  "label": "clean",
+  "n_pairs": 34,
+  "fail_rate": 0.0
+ },
+ "35669374": {
+  "label": "clean",
+  "n_pairs": 10,
+  "fail_rate": 0.5
+ },
+ "35669367": {
+  "label": "clean",
+  "n_pairs": 20,
+  "fail_rate": 0.8
+ },
+ "35669363": {
+  "label": "clean",
+  "n_pairs": 10,
+  "fail_rate": 0.0
+ },
+ "35509857": {
+  "label": "clean",
+  "n_pairs": 6,
+  "fail_rate": 0.6667
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "n_prob": 14,
+ "n_clean": 9,
+ "mean_prob": 0.526,
+ "mean_clean": 0.382,
+ "auc": 0.611,
+ "perm_p": 0.3906,
+ "kill": "FAIL"
+}

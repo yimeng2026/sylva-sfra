@@ -29,5 +29,17 @@
 - **GRIMScanner / statcheck 官方标注数据集**（Skyttner et al. 2021, *Behavior Research Methods*；OSF 托管，本环境 OSF 可达）：直接用其**人工标注的 (mean,n) + 是否 GRIM-fail**，在撤稿 vs 正常子集上评估 GRIM 判别力/假阳性/基率 PPV——绕开自动配对瓶颈。
 - 或改用**结构化表格解析**（按 `<table>` 表头 n 列 + 行 mean 单元格配对），比文本窗口准，但工程量大。
 
+## v3 表格感知配对 + "勾"的核验（升级路径，仍 FAIL）
+改用 EuropePMC `<table>` 行/列对齐（mean 单元格配同行整数 n，或表级唯一 n），可评分率从 ~13% 升到 撤稿14/正常9：
+| 档位 | scored prob/clean | prob fail | clean fail | AUC | 置换 p | KILL |
+|---|---|---|---|---|---|---|
+| 全配对(含 table 兜底) | 14/9 | 0.526 | 0.382 | 0.611 | 0.391 | FAIL |
+| **仅 row 对齐(高置信)** | 9/6 | 0.632 | 0.462 | 0.639 | 0.407 | FAIL |
+
+**"勾"核验发现的真问题**：读 `pairing_detail.csv` 见某撤稿论文 38 个 mean 全被配同一 `n=63`（多组表被表级单一 n 兜底 → n 错配 → 合法均值判"不可能"）；即便只取 row 对齐，正常组 fail 仍 0.46（row 里的整数未必是该 mean 的 n）。→ **自动/半自动 (mean,n) 配对引入的假阳性，淹没撤稿与正常的真实差异**。
+
+## 最终结论（F1 收口）
+GRIM 算法正确（自检 PASS），但**自动/半自动 (mean,n) 配对无法产出足够干净、足够多的医学撤稿 RCT 金标来验证 GRIM 判别力**；两档均 KILL=FAIL。要真做 F1，需**人工逐表核对 (mean,n)** 的专用金标集（非自动可及）。这是诚实的方法学边界，不是失败——它证伪了"AI 自动全文配对 + GRIM 即可大规模打假"的叙事。
+
 ## 可复现
-`grim.py`（算法+自检）、`grim_extract.py`（v2 抽取）、`eval_from_cache.py`、`falsify_grim.py`；数据 `data/grim_cache2.json`、`data/grim_group.json`、`data/falsify_grim.json`。
+`grim.py`（算法+自检）、`grim_extract.py`（v2 文本窗口）、`table_grim.py`（v3 表格感知）、`falsify_grim.py`/`falsify_table.py`/`falsify_rowonly.py`；数据 `data/`（含 `pairing_detail.csv` 配对明细供人工复核）。
