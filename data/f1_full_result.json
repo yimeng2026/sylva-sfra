@@ -1,0 +1,20 @@
+{
+ "rows": 877,
+ "v2_2_count": 119,
+ "ones_total": 484,
+ "zeros_total": 274,
+ "papers_scored": 134,
+ "papers_prob": 91,
+ "papers_clean": 43,
+ "group_mean_fail_prob": 0.6612,
+ "group_mean_fail_clean": 0.5116,
+ "auc": 0.5889,
+ "perm_p": 1.0,
+ "auto_flags_scored": 530,
+ "true_flags": 484,
+ "false_positives": 46,
+ "precision": 0.9132,
+ "fpr": 0.0868,
+ "alignment_prefilled_ids_1_110": false,
+ "kill": "FAIL"
+}
