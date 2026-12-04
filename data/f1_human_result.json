@@ -1,0 +1,18 @@
+{
+ "rows": 110,
+ "ones": 69,
+ "zeros": 41,
+ "papers": 23,
+ "papers_prob": 14,
+ "papers_clean": 9,
+ "group_mean_fail_prob": 0.6964,
+ "group_mean_fail_clean": 0.4667,
+ "auc": 0.6032,
+ "perm_p": 1.0,
+ "auto_flags": 86,
+ "true_flags": 69,
+ "false_positives": 17,
+ "precision": 0.8023,
+ "fpr": 0.1977,
+ "kill": "FAIL"
+}

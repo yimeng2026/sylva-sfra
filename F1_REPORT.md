@@ -41,5 +41,22 @@
 ## 最终结论（F1 收口）
 GRIM 算法正确（自检 PASS），但**自动/半自动 (mean,n) 配对无法产出足够干净、足够多的医学撤稿 RCT 金标来验证 GRIM 判别力**；两档均 KILL=FAIL。要真做 F1，需**人工逐表核对 (mean,n)** 的专用金标集（非自动可及）。这是诚实的方法学边界，不是失败——它证伪了"AI 自动全文配对 + GRIM 即可大规模打假"的叙事。
 
+## v4 人工核对后的真 F1（终版，2026-12-04）
+勾选由**乔瀚人工核对**（GLM-5.4 辅助；手写版照片归档 `data/checklist_photo_handwritten.jpg`，逐字转录 `data/F1_checklist_handwritten_transcript.md`）：110/110 行全覆盖（**69 个 1 / 41 个 0**，无需填 2）。
+
+| 指标 | 值 |
+|---|---|
+| **自动红旗精确率** | **80.2%**（86 个自动红旗中 69 个经人工确认为真·GRIM 不相容） |
+| 自动红旗假阳性率 | 19.8%（17 个，多为配错 n：25–33、54–58、106–109 等"其他计数列"） |
+| 核对后组 fail 率 | 撤稿 **0.696** vs 正常 **0.467** |
+| AUC（篇级，撤稿 14 vs 正常 9） | 0.603 |
+| 置换检验 p（10000 次） | **1.0（完全不显著）** |
+| KILL（判别撤稿） | **FAIL** |
+
+**终版结论**：
+1. **GRIM 是高精确度的"统计不相容"探测器（80.2%）**——但它的红旗**不是撤稿/造假特异信号**：撤稿高发刊内的正常 RCT 也有 46.7% 的核对后不相容率。
+2. GRIM 的正确用途 = **人工复核前的统计一致性线索**（可与 LLM-RIA 排序互补，留 F3 检验），**而非独立造假判别器**。
+3. 负结果链完整闭合：自动配对噪声（v2/v3 KILL FAIL）→ 人工核对清噪后，GRIM 精确度高但判别力无 → "确定性法证自动打假"叙事再次被可证伪协议约束。手写勾选口径特别注明：**"真红旗"仅表示配对后的 GRIM 统计不相容，不能单独据此认定造假。**
+
 ## 可复现
-`grim.py`（算法+自检）、`grim_extract.py`（v2 文本窗口）、`table_grim.py`（v3 表格感知）、`falsify_grim.py`/`falsify_table.py`/`falsify_rowonly.py`；数据 `data/`（含 `pairing_detail.csv` 配对明细供人工复核）。
+`grim.py`（算法+自检）、`grim_extract.py`（v2 文本窗口）、`table_grim.py`（v3 表格感知）、`falsify_grim.py`/`falsify_table.py`/`falsify_rowonly.py`、`fill_and_f1.py`（v4 手写区间填值+终版 F1）；数据 `data/`（`pairing_detail.csv` 配对明细、`checked_checklist.csv` 人工核对表、`f1_human_result.json` 终版结果、`checklist_photo_handwritten.jpg` 手写原件、`F1_checklist_handwritten_transcript.md` 转录）。审核人：乔瀚（人工勾选）。
