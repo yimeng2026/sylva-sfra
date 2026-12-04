@@ -1,0 +1,35 @@
+{
+ "FINAL_877": {
+  "rows": 877,
+  "papers": 154,
+  "papers_prob": 101,
+  "papers_clean": 53,
+  "mean_fail_prob": 0.6436,
+  "mean_fail_clean": 0.544,
+  "auc": 0.5671,
+  "perm_p": 0.1404,
+  "auto_flags": 611,
+  "true_flags": 550,
+  "precision": 0.9002,
+  "kill": "FAIL"
+ },
+ "sensitivity_integer_only": {
+  "rows": 830,
+  "excluded_continuous": 47,
+  "stats": {
+   "rows": 830,
+   "papers": 154,
+   "papers_prob": 101,
+   "papers_clean": 53,
+   "mean_fail_prob": 0.6436,
+   "mean_fail_clean": 0.5173,
+   "auc": 0.5767,
+   "perm_p": 0.0804,
+   "auto_flags": 584,
+   "true_flags": 531,
+   "precision": 0.9092,
+   "kill": "FAIL"
+  }
+ },
+ "note": "877/877 human-checked (Qiao Han, GLM-5.4 assisted); upgraded standard: mispaired-n re-GRIMed with correct n; continuous-variable rows flagged advisory"
+}
