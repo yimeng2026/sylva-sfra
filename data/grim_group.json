@@ -1,0 +1,62 @@
+{
+ "problematic": [
+  {
+   "pmid": "36118833",
+   "pmcid": "PMC9473919",
+   "n_pairs": 26,
+   "fail_rate": 0.0385,
+   "fails": 1
+  },
+  {
+   "pmid": "36035303",
+   "pmcid": "PMC9410929",
+   "n_pairs": 34,
+   "fail_rate": 0.4706,
+   "fails": 16
+  },
+  {
+   "pmid": "35912143",
+   "pmcid": "PMC9329005",
+   "n_pairs": 6,
+   "fail_rate": 0.1667,
+   "fails": 1
+  },
+  {
+   "pmid": "35770127",
+   "pmcid": "PMC9236781",
+   "n_pairs": 20,
+   "fail_rate": 0.6,
+   "fails": 12
+  }
+ ],
+ "clean": [
+  {
+   "pmid": "36277011",
+   "pmcid": "PMC9581658",
+   "n_pairs": 4,
+   "fail_rate": 0.25,
+   "fails": 1
+  },
+  {
+   "pmid": "35669367",
+   "pmcid": "PMC9166957",
+   "n_pairs": 19,
+   "fail_rate": 0.8421,
+   "fails": 16
+  },
+  {
+   "pmid": "35669363",
+   "pmcid": "PMC9167118",
+   "n_pairs": 3,
+   "fail_rate": 0.0,
+   "fails": 0
+  },
+  {
+   "pmid": "35620203",
+   "pmcid": "PMC9129941",
+   "n_pairs": 22,
+   "fail_rate": 0.0,
+   "fails": 0
+  }
+ ]
+}
