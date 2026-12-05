@@ -1,0 +1,56 @@
+{
+ "sheet": "人类专业评审_回收表.csv",
+ "n_rows": 70,
+ "var_type_dist": {
+  "未明": 39,
+  "整数": 9,
+  "连续": 22
+ },
+ "q1_dist": {
+  "不确定": 64,
+  "是": 3,
+  "否": 3
+ },
+ "true_n_filled": 68,
+ "funnel": [
+  {
+   "stage": "L0 自动原始(候选n·不分变量)",
+   "rows": 70,
+   "flagged": 19,
+   "tp": 6,
+   "fp": 13,
+   "precision": 0.316
+  },
+  {
+   "stage": "L1 +变量整数性(剔除连续/未明)",
+   "rows": 9,
+   "flagged": 6,
+   "tp": 6,
+   "fp": 0,
+   "precision": 1.0
+  },
+  {
+   "stage": "L2 +用真实n重算",
+   "rows": 9,
+   "flagged": 6,
+   "tp": 6,
+   "fp": 0,
+   "precision": 1.0
+  },
+  {
+   "stage": "L3 +仅来源可靠(Q1=是)",
+   "rows": 1,
+   "flagged": 1,
+   "tp": 1,
+   "fp": 0,
+   "precision": 1.0
+  }
+ ],
+ "l0_flag_attribution": {
+  "整数·真不相容(GOLD=真红旗)": 6,
+  "变量类型未明(无法确认适用)": 5,
+  "连续变量(GRIM不适用→假阳性)": 8
+ },
+ "wrong_n_flips_to_compatible": 0,
+ "note": "precision uses GOLD=整数变量且用最佳n仍不相容; 小样本/低可靠层的精确率仅演示流程，不代表全库"
+}
