@@ -1,121 +1,121 @@
-﻿编号,PMID,PMCID,期刊,报告均值,均值小数位,SD,候选样本量n,n的出处(列头或行标签原文),出处类型,Q1_该出处是否为此均值的组样本量(是/否/不确定),Q2_均值乘n能否为整数(能/不能/不确定),备注,全文链接
-V3-001,36188104,PMC9519294,Comput Math Methods Med,1.89,2,0.68,37,Study group ( n = 37),column_header,是,能,1.89×37=69.93，区间含 70,https://www.europepmc.org/article/MED/36188104
-V3-002,36718494,PMC10088817,Int Wound J,47.12,2,4.38,75,Control group [Deep II degree (n = 75)],column_header,是,能,47.12×75=3534.00；疑年龄（整数）,https://www.europepmc.org/article/MED/36718494
-V3-003,36213587,PMC9534668,Comput Math Methods Med,0.75,2,0.78,30,P,column_header,否,,出处为 P 值列；该文每组 30 例，按 30 仍不相容（22.5）,https://www.europepmc.org/article/MED/36213587
-V3-004,38272791,PMC10794078,Int Wound J,130.0,1,10.1,23,Observation group ( n = 23),column_header,是,能,130.0×23=2990；疑血压（连续）,https://www.europepmc.org/article/MED/38272791
-V3-005,36188104,PMC9519294,Comput Math Methods Med,0.72,2,0.45,37,Study group ( n = 37),column_header,是,能,1.89×37=69.93，区间含 70,https://www.europepmc.org/article/MED/36188104
-V3-006,36188104,PMC9519294,Comput Math Methods Med,693.43,2,80.86,37,Study group ( n = 37),column_header,是,能,693.43×37=25656.91，含 25657,https://www.europepmc.org/article/MED/36188104
-V3-007,35789604,PMC9250434,Dis Markers,1.61,2,0.21,32,Tongqiao Biyan Pian ( n = 32),column_header,是,不能,1.61×32=51.52，区间无整数,https://www.europepmc.org/article/MED/35789604
-V3-008,35813410,PMC9259337,Comput Math Methods Med,0.45,2,0.02,60,Research group ( n = 60),column_header,是,能,0.45×60=27.00,https://www.europepmc.org/article/MED/35813410
-V3-009,35860190,PMC9293499,Comput Math Methods Med,2.58,2,0.69,80,Observation group ( n = 80),column_header,是,能,2.58×80=206.40，含 206（边界）,https://www.europepmc.org/article/MED/35860190
-V3-010,35912144,PMC9337913,Comput Math Methods Med,5.11,2,0.86,39,Control group ( n = 39),column_header,是,不能,5.11×39=199.29，区间无整数,https://www.europepmc.org/article/MED/35912144
-V3-011,36213587,PMC9534668,Comput Math Methods Med,0.23,2,0.37,30,"Post-op 1 day (g/mm 2 , x̅ ± s )",column_header,否,,出处为时间点列；每组 30 例，按 30 相容（6.9→7）,https://www.europepmc.org/article/MED/36213587
-V3-012,36299678,PMC9592187,Comput Math Methods Med,2.07,2,0.51,54,Control group ( n = 54),column_header,是,能,2.07×54=111.78，含 112,https://www.europepmc.org/article/MED/36299678
-V3-013,36213587,PMC9534668,Comput Math Methods Med,0.07,2,0.0,30,"Pre-op (g/mm 2 , x̅ ± s )",column_header,否,,出处为时间点列；每组 30 例，按 30 相容（2.1→2）,https://www.europepmc.org/article/MED/36213587
-V3-014,36157208,PMC9492327,Dis Markers,30.29,2,1.23,21,Study ( n = 21),column_header,是,能,30.29×21=636.09，含 636,https://www.europepmc.org/article/MED/36157208
-V3-015,36193496,PMC9526591,Dis Markers,0.25,2,0.08,65,Control ( n = 65),column_header,是,能,0.25×65=16.25，含 16,https://www.europepmc.org/article/MED/36193496
-V3-016,36718494,PMC10088817,Int Wound J,48.03,2,3.38,77,Study group [severe (n = 77)],column_header,是,能,48.03×77=3698.31，含 3698,https://www.europepmc.org/article/MED/36718494
-V3-017,35860190,PMC9293499,Comput Math Methods Med,18.53,2,2.21,80,Observation group ( n = 80),column_header,是,能,18.53×80=1482.40，含 1482（边界）,https://www.europepmc.org/article/MED/35860190
-V3-018,35789604,PMC9250434,Dis Markers,2.62,2,0.22,32,Tongqiao Biyan Pian ( n = 32),column_header,是,能,2.62×32=83.84，含 84（边界）,https://www.europepmc.org/article/MED/35789604
-V3-019,36188104,PMC9519294,Comput Math Methods Med,2.42,2,0.65,36,Control group ( n = 36),column_header,是,能,2.42×36=87.12，含 87,https://www.europepmc.org/article/MED/36188104
-V3-020,36051936,PMC9424036,Contrast Media Mol Imaging,121.51,2,15.369,51,No osseous metastasis ( N = 51),column_header,是,能,121.51×51=6197.01，含 6197,https://www.europepmc.org/article/MED/36051936
-V3-021,35789604,PMC9250434,Dis Markers,30.39,2,1.67,32,Tongqiao Biyan Pian ( n = 32),column_header,是,不能,30.39×32=972.48，区间无整数,https://www.europepmc.org/article/MED/35789604
-V3-022,36118833,PMC9473919,Comput Math Methods Med,20.6,1,4.0,46,Control group ( n = 46),column_header,是,能,20.6×46=947.6，含 946–949,https://www.europepmc.org/article/MED/36118833
-V3-023,36299678,PMC9592187,Comput Math Methods Med,13.43,2,3.88,54,Control group ( n = 54),column_header,是,能,13.43×54=725.22，含 725,https://www.europepmc.org/article/MED/36299678
-V3-024,38606653,PMC11009941,Int Wound J,4.27,2,1.36,170,Tailored wound‐centric intervention ( n = 170),column_header,是,能,4.27×170=725.90，含 726,https://www.europepmc.org/article/MED/38606653
-V3-025,36158133,PMC9492332,Comput Math Methods Med,18.5,1,13.5,64,Complete compliance ( n = 64),column_header,是,能,18.5×64=1184；排出时间（连续）；依从性亚组,https://www.europepmc.org/article/MED/36158133
-V3-026,40478453,PMC12144064,Dis Markers,23.83,2,3.27,76,100% FiO 2 ( n = 76),column_header,是,能,23.83×76=1811.08，含 1811,https://www.europepmc.org/article/MED/40478453
-V3-027,41967902,PMC13070664,Int Wound J,13.04,2,3.74,75,Observation group ( N = 75),column_header,是,能,13.04×75=978.00,https://www.europepmc.org/article/MED/41967902
-V3-028,37082189,PMC10113045,Biomed Res Int,0.3,2,0.16,13,sEMG control group ( n = 13),column_header,是,不能,0.3×13=3.90；表记 d=2 存疑，按 d=1 则含 4,https://www.europepmc.org/article/MED/37082189
-V3-029,36082154,PMC9448609,Biomed Res Int,48.1,2,22.15,16,Control ( N = 16),column_header,是,不能,48.1×16=769.60，区间无整数,https://www.europepmc.org/article/MED/36082154
-V3-030,36082154,PMC9448609,Biomed Res Int,9.7,1,2.9,34,Total ( N = 34),column_header,是,能,9.7×34=329.8；Total 列合计；肌力（连续）,https://www.europepmc.org/article/MED/36082154
-V3-031,35845953,PMC9279063,Biomed Res Int,81.2,1,13.7,30,Group-SD ( n = 30),column_header,是,能,81.2×30=2436,https://www.europepmc.org/article/MED/35845953
-V3-032,32410922,PMC7201621,Contrast Media Mol Imaging,27.9,1,5.0,112,Group BW ( n = 112),column_header,是,能,27.9×112=3124.8,https://www.europepmc.org/article/MED/32410922
-V3-033,40159458,PMC11955250,Int Wound J,6.92,2,2.66,10,Interventional group A,column_header,是,不能,6.92×10=69.20，区间无整数；每组 10 例（正文）,https://www.europepmc.org/article/MED/40159458
-V3-034,40159458,PMC11955250,Int Wound J,46.38,2,20.84,10,Interventional group A,column_header,是,不能,46.38×10=463.80，区间无整数；每组 10 例（正文）,https://www.europepmc.org/article/MED/40159458
-V3-035,35757477,PMC9225856,Biomed Res Int,1.65,2,0.93,17,Saline group ( n = 17),column_header,是,能,1.65×17=28.05，含 28,https://www.europepmc.org/article/MED/35757477
-V3-036,41715039,PMC12922225,Dis Markers,0.95,2,0.34,40,IIV ( n = 40),column_header,是,能,0.95×40=38.00,https://www.europepmc.org/article/MED/41715039
-V3-037,36817862,PMC9937758,Biomed Res Int,19.55,2,1.64,50,Control group ( n = 50),column_header,是,不能,19.55×50=977.50，区间无整数,https://www.europepmc.org/article/MED/36817862
-V3-038,35425838,PMC9005304,Biomed Res Int,1.39,2,0.12,20,Experimental group ( n = 20),column_header,是,不能,1.39×20=27.80，区间无整数,https://www.europepmc.org/article/MED/35425838
-V3-039,35198631,PMC8858717,Biomed Res Int,7.43,2,1.25,90,Treatment group ( n = 90),column_header,是,能,7.43×90=668.70，含 669,https://www.europepmc.org/article/MED/35198631
-V3-040,35757477,PMC9225856,Biomed Res Int,1.17,2,0.1,20,Phentolamine+lidocaine group ( n = 20),column_header,是,不能,1.17×20=23.40，区间无整数,https://www.europepmc.org/article/MED/35757477
-V3-041,35341011,PMC8947899,Comput Math Methods Med,1.48,2,0.77,25,Observation group ( n = 25),column_header,是,能,1.48×25=37.00,https://www.europepmc.org/article/MED/35341011
-V3-042,37082189,PMC10113045,Biomed Res Int,31.95,2,17.45,18,Experimental group ( n = 18),column_header,是,不能,31.95×18=575.10，区间无整数,https://www.europepmc.org/article/MED/37082189
-V3-043,37082189,PMC10113045,Biomed Res Int,20.17,2,7.51,16,Control group ( n = 16),column_header,是,不能,20.17×16=322.72，区间无整数,https://www.europepmc.org/article/MED/37082189
-V3-044,36647546,PMC9840547,Biomed Res Int,232.78,2,60.76,25,RIPC group ( n = 25),column_header,是,不能,232.78×25=5819.50，区间无整数,https://www.europepmc.org/article/MED/36647546
-V3-045,37082189,PMC10113045,Biomed Res Int,19.0,2,6.29,17,Experimental group ( n = 17),column_header,是,能,19.0×17=323.00,https://www.europepmc.org/article/MED/37082189
-V3-046,35669367,PMC9166957,Comput Math Methods Med,4.521,3,0.272,52,Observation group ( n = 52),column_header,是,不能,4.521×52=235.092，区间无整数,https://www.europepmc.org/article/MED/35669367
-V3-047,35909493,PMC9328978,Biomed Res Int,0.2,2,1.08,17,CG ( n = 17),column_header,是,不能,0.2×17=3.40；表记 d=2 存疑，按 d=1 则相容（含 3、4）,https://www.europepmc.org/article/MED/35909493
-V3-048,35414801,PMC8977294,Contrast Media Mol Imaging,37.89,2,4.29,60,H2H group ( n = 60),column_header,是,不能,37.89×60=2273.40，区间无整数,https://www.europepmc.org/article/MED/35414801
-V3-049,37082189,PMC10113045,Biomed Res Int,23.25,2,9.05,16,Control group ( n = 16),column_header,是,能,23.25×16=372.00,https://www.europepmc.org/article/MED/37082189
-V3-050,37574848,PMC10681464,Int Wound J,31.21,2,4.97,49,Study group ( n = 49),column_header,是,不能,31.21×49=1529.29，区间无整数,https://www.europepmc.org/article/MED/37574848
-V3-051,36226241,PMC9550492,Comput Math Methods Med,8.25,2,2.02,63,Benefit,row_label,否,,行标签为维度名 Benefit；每组 63 例，按 63 相容（520）,https://www.europepmc.org/article/MED/36226241
-V3-052,36247849,PMC9534652,Contrast Media Mol Imaging,61.47,2,10.29,61,KPS score,row_label,否,,变量名 KPS；每组 61 例，按 61 仍不相容（3749.67）,https://www.europepmc.org/article/MED/36247849
-V3-053,38468432,PMC10928246,Int Wound J,54.69,2,6.81,20,AN,row_label,不确定,,AN 为组别缩写、未标 n；若 n=20 仍不相容（1093.8）,https://www.europepmc.org/article/MED/38468432
-V3-054,36247849,PMC9534652,Contrast Media Mol Imaging,23.15,2,3.61,61,NTx (nmol/L),row_label,否,,变量名 NTx；每组 61 例，按 61 相容（1412）,https://www.europepmc.org/article/MED/36247849
-V3-055,36158118,PMC9507657,Comput Math Methods Med,5.84,2,1.21,50,After intubation 24 h,row_label,否,,时间点；每组 50 例，按 50 相容（292）,https://www.europepmc.org/article/MED/36158118
-V3-056,35912151,PMC9337927,Comput Math Methods Med,105.38,2,19.03,92,GRACE score,row_label,否,,变量名 GRACE；每组 92 例，按 92 相容（9695）,https://www.europepmc.org/article/MED/35912151
-V3-057,36035303,PMC9410929,Comput Math Methods Med,67.73,2,5.48,51,Before nursing (points),row_label,否,,时间点；每组 51 例，按 51 相容（3454）,https://www.europepmc.org/article/MED/36035303
-V3-058,35694708,PMC9177298,Contrast Media Mol Imaging,7.12,2,1.69,78,Before treatment,row_label,否,,时间点；每组 78 例，按 78 相容（555）,https://www.europepmc.org/article/MED/35694708
-V3-059,35919499,PMC9293535,Contrast Media Mol Imaging,9.21,2,0.62,50,Bacillus lactis (Ig CF/g),row_label,否,,变量名；每组 50 例，按 50 仍不相容（460.5）,https://www.europepmc.org/article/MED/35919499
-V3-060,35770127,PMC9236781,Comput Math Methods Med,59.54,2,13.19,39,Time to answer alarm(s),row_label,否,,变量名；每组 39 例，按 39 相容（2322）,https://www.europepmc.org/article/MED/35770127
-V3-061,36226241,PMC9550492,Comput Math Methods Med,8.16,2,2.09,63,Benefit,row_label,否,,维度名；每组 63 例，按 63 相容（514）,https://www.europepmc.org/article/MED/36226241
-V3-062,35655483,PMC9152411,Biomed Res Int,34.22,2,4.12,52,Depression,row_label,否,,维度名；每组 52 例，按 52 仍不相容（1779.44）,https://www.europepmc.org/article/MED/35655483
-V3-063,36082065,PMC9427318,Contrast Media Mol Imaging,35.33,2,2.01,49,After therapy,row_label,否,,时间点；每组 49 例，按 49 相容（1731）,https://www.europepmc.org/article/MED/36082065
-V3-064,35655483,PMC9152411,Biomed Res Int,32.41,2,3.06,52,Observation group (52),row_label,是,不能,32.41×52=1685.32，区间无整数；每组 52 例,https://www.europepmc.org/article/MED/35655483
-V3-065,36247849,PMC9534652,Contrast Media Mol Imaging,60.09,2,11.05,61,KPS score,row_label,否,,变量名 KPS；每组 61 例，按 61 仍不相容（3665.49）,https://www.europepmc.org/article/MED/36247849
-V3-066,38572781,PMC10993332,Int Wound J,57.13,2,6.04,30,BN,row_label,不确定,,BN 为组别缩写、未标 n；若 n=30 相容（1714）,https://www.europepmc.org/article/MED/38572781
-V3-067,35912158,PMC9337933,Comput Math Methods Med,58.38,2,6.48,29,Before intervention,row_label,否,,时间点；每组 29 例，按 29 相容（1693）,https://www.europepmc.org/article/MED/35912158
-V3-068,36035303,PMC9410929,Comput Math Methods Med,118.19,2,7.25,51,After 1 week of nursing,row_label,否,,时间点；每组 51 例，按 51 仍不相容（6027.69）,https://www.europepmc.org/article/MED/36035303
-V3-069,36158127,PMC9499753,Comput Math Methods Med,36.63,2,8.32,40,Average age (years),row_label,否,,变量名年龄；每组 40 例，按 40 相容（1465，边界）,https://www.europepmc.org/article/MED/36158127
-V3-070,35607441,PMC9124088,Dis Markers,136.62,2,9.97,87,After nursing,row_label,否,,时间点；每组 87 例，按 87 相容（11886）,https://www.europepmc.org/article/MED/35607441
-V3-071,36132088,PMC9484896,Biomed Res Int,40.86,2,0.72,42,Time,row_label,否,,变量名 Time；每组 42 例，按 42 相容（1716）,https://www.europepmc.org/article/MED/36132088
-V3-072,36262979,PMC9553477,Contrast Media Mol Imaging,53.66,2,5.5,52,SDS,row_label,否,,变量名 SDS（整数）；每组 52 例，按 52 仍不相容,https://www.europepmc.org/article/MED/36262979
-V3-073,36262979,PMC9553477,Contrast Media Mol Imaging,6.52,2,1.72,52,Living ability,row_label,否,,维度名；每组 52 例，按 52 相容（339）,https://www.europepmc.org/article/MED/36262979
-V3-074,36132088,PMC9484896,Biomed Res Int,31.04,2,0.67,42,Time,row_label,否,,变量名 Time；每组 42 例，按 42 仍不相容（1303.68）,https://www.europepmc.org/article/MED/36132088
-V3-075,36262979,PMC9553477,Contrast Media Mol Imaging,6.12,2,1.37,52,Care and interest,row_label,否,,维度名；每组 52 例，按 52 相容（318）,https://www.europepmc.org/article/MED/36262979
-V3-076,35685661,PMC9170458,Contrast Media Mol Imaging,42.35,2,10.24,34,IL-6,row_label,否,,变量名 IL-6（连续）；每组 34 例，按 34 相容（1440）,https://www.europepmc.org/article/MED/35685661
-V3-077,35685661,PMC9170458,Contrast Media Mol Imaging,0.33,2,0.09,34,After treatment,row_label,否,,时间点；每组 34 例，按 34 相容（11）,https://www.europepmc.org/article/MED/35685661
-V3-078,36132088,PMC9484896,Biomed Res Int,742.35,2,92.64,42,a p,row_label,否,,标签“a p”含义不明；每组 42 例，按 42 仍不相容,https://www.europepmc.org/article/MED/36132088
-V3-079,41734913,PMC12932018,Int Wound J,41.2,1,22.1,58,Control group,row_label,不确定,,组名未标 n；若 n=58 相容（2389.6）,https://www.europepmc.org/article/MED/41734913
-V3-080,35280707,PMC8896927,Contrast Media Mol Imaging,73.55,2,4.55,68,Diastolic blood pressure (mmHg),row_label,否,,变量名 DBP（连续）；每组 68 例，按 68 仍不相容,https://www.europepmc.org/article/MED/35280707
-V3-081,35280707,PMC8896927,Contrast Media Mol Imaging,18.25,2,1.27,68,Respiratory rate (f/min −1 ),row_label,否,,变量名呼吸频率（整数）；每组 68 例，按 68 相容（1241）,https://www.europepmc.org/article/MED/35280707
-V3-082,34976108,PMC8716213,Comput Math Methods Med,7.46,2,1.02,75,TG,row_label,否,,变量名 TG（连续）；每组 75 例，按 75 仍不相容（559.5）,https://www.europepmc.org/article/MED/34976108
-V3-083,36647546,PMC9840547,Biomed Res Int,104.72,2,8.04,25,T3,row_label,否,,变量名 T3（连续）；每组 25 例，按 25 相容（2618）,https://www.europepmc.org/article/MED/36647546
-V3-084,41734913,PMC12932018,Int Wound J,41.7,1,21.5,80,Control group,row_label,不确定,,组名未标 n；若 n=80 相容（3336）,https://www.europepmc.org/article/MED/41734913
-V3-085,41734913,PMC12932018,Int Wound J,63.8,1,20.9,35,HBO group,row_label,不确定,,组名未标 n；若 n=35 相容（2233）,https://www.europepmc.org/article/MED/41734913
-V3-086,36132088,PMC9484896,Biomed Res Int,1.21,2,0.28,42,Group,row_label,否,,仅“Group”未标 n；若 n=42 相容（51）,https://www.europepmc.org/article/MED/36132088
-V3-087,35685661,PMC9170458,Contrast Media Mol Imaging,26.54,2,7.01,34,After treatment,row_label,否,,时间点；每组 34 例，按 34 仍不相容（902.36）,https://www.europepmc.org/article/MED/35685661
-V3-088,34976108,PMC8716213,Comput Math Methods Med,2.04,2,0.89,75,Observation group ( n = 75),row_label,是,能,2.04×75=153.00,https://www.europepmc.org/article/MED/34976108
-V3-089,35685654,PMC9167137,Contrast Media Mol Imaging,23.34,2,2.41,30,BMI (kg/m 2 ),row_label,否,,变量名 BMI（连续）；每组 30 例，按 30 仍不相容（700.2）,https://www.europepmc.org/article/MED/35685654
-V3-090,35909493,PMC9328978,Biomed Res Int,1.6,2,0.51,15,T1,row_label,否,,时间点 T1；每组 15 例，按 15 相容（24）,https://www.europepmc.org/article/MED/35909493
-V3-091,35924272,PMC9343183,Biomed Res Int,1.98,2,0.74,200,Sleeping drug,caption_unique,否,,变量名；n=200 来源需核对；若 n=200 相容（396）,https://www.europepmc.org/article/MED/35924272
-V3-092,35941979,PMC9356888,Biomed Res Int,83.7,1,11.5,8,Indicators,caption_unique,否,,表头“Indicators”；该文每组 15 例，n=8 与原文不符,https://www.europepmc.org/article/MED/35941979
-V3-093,35941979,PMC9356888,Biomed Res Int,89.3,1,6.8,8,Traditional training group,caption_unique,否,,组名但该文每组 15 例，n=8 与原文不符,https://www.europepmc.org/article/MED/35941979
-V3-094,36051926,PMC9410831,Contrast Media Mol Imaging,1.71,2,0.32,50,DAO (U/ml),caption_unique,否,,变量名 DAO（连续）；每组 50 例，按 50 仍不相容（85.5）,https://www.europepmc.org/article/MED/36051926
-V3-095,35036429,PMC8754617,Biomed Res Int,172.5,2,2.78,36,SBP,caption_unique,否,,变量名 SBP（连续）；每组 36 例，按 36 相容（6210）,https://www.europepmc.org/article/MED/35036429
-V3-096,35941979,PMC9356888,Biomed Res Int,90.3,1,8.7,8,Indicators,caption_unique,否,,表头“Indicators”；该文每组 15 例，n=8 与原文不符,https://www.europepmc.org/article/MED/35941979
-V3-097,35036429,PMC8754617,Biomed Res Int,133.75,2,9.77,36,DBP,caption_unique,否,,变量名 DBP（连续）；每组 36 例，按 36 相容（4815）,https://www.europepmc.org/article/MED/35036429
-V3-098,35941979,PMC9356888,Biomed Res Int,90.3,1,9.4,15,Indicators,caption_unique,否,,表头“Indicators”；n=15 与该文每组 15 例一致，按 15 相容,https://www.europepmc.org/article/MED/35941979
-V3-099,35036429,PMC8754617,Biomed Res Int,137.08,2,14.45,36,DBP,caption_unique,否,,变量名 DBP（连续）；每组 36 例，按 36 相容（4934.88）,https://www.europepmc.org/article/MED/35036429
-V3-100,36051926,PMC9410831,Contrast Media Mol Imaging,1.82,2,0.32,50,D-Lactate (ng/ml),caption_unique,否,,变量名 D-乳酸（连续）；每组 50 例，按 50 相容（91）,https://www.europepmc.org/article/MED/36051926
-V3-101,35685671,PMC9167092,Contrast Media Mol Imaging,23.5,2,3.42,50,After treatment,caption_unique,否,,时间点；每组 50 例，按 50 相容（1175）,https://www.europepmc.org/article/MED/35685671
-V3-102,35941979,PMC9356888,Biomed Res Int,66.2,1,10.4,7,Indicators,caption_unique,否,,表头“Indicators”；该文每组 15 例，n=7 与原文不符,https://www.europepmc.org/article/MED/35941979
-V3-103,35036429,PMC8754617,Biomed Res Int,170.08,2,4.31,36,SBP,caption_unique,否,,变量名 SBP（连续）；每组 36 例，按 36 相容（6122.88）,https://www.europepmc.org/article/MED/35036429
-V3-104,36072634,PMC9398816,Contrast Media Mol Imaging,1.7,2,0.41,46,miR-34mRNA,caption_unique,否,,变量名 miR-34（连续）；每组 46 例，按 46 相容（78）,https://www.europepmc.org/article/MED/36072634
-V3-105,36072634,PMC9398816,Contrast Media Mol Imaging,10.51,2,1.44,46,Time point,caption_unique,否,,时间点；每组 46 例，按 46 仍不相容（483.46）,https://www.europepmc.org/article/MED/36072634
-V3-106,36105938,PMC9467732,Biomed Res Int,29.65,2,6.36,123,Pretest M ± SD,caption_unique,否,,统计标签；每组 123 例，按 123 相容（3647）,https://www.europepmc.org/article/MED/36105938
-V3-107,42319445,PMC13282357,Dis Markers,77.1,1,6.2,9,Mean ± SD,caption_unique,否,,统计标签；n=9 来源需核对；若 n=9 相容（694）,https://www.europepmc.org/article/MED/42319445
-V3-108,35136417,PMC8818402,Comput Math Methods Med,9.8,1,2.6,40,Group A,caption_unique,不确定,,组名未标 n；若 n=40 相容（392）,https://www.europepmc.org/article/MED/35136417
-V3-109,42514445,PMC13414537,Dis Markers,2.07,2,0.2,12,Post-WB,caption_unique,否,,时间点；每组 12 例，按 12 仍不相容（24.84）,https://www.europepmc.org/article/MED/42514445
-V3-110,42514445,PMC13414537,Dis Markers,1.9,1,0.2,12,Post-PL,caption_unique,否,,时间点；每组 12 例，按 12 相容（23）,https://www.europepmc.org/article/MED/42514445
-V3-111,36105938,PMC9467732,Biomed Res Int,3.23,2,1.04,123,Posttest M ± SD,caption_unique,否,,统计标签；每组 123 例，按 123 相容（397）,https://www.europepmc.org/article/MED/36105938
-V3-112,36105938,PMC9467732,Biomed Res Int,21.2,2,7.65,123,Posttest M ± SD,caption_unique,否,,统计标签；每组 123 例，按 123 相容（2607/2608）,https://www.europepmc.org/article/MED/36105938
-V3-113,42514445,PMC13414537,Dis Markers,14.1,1,3.8,12,Pre-PL,caption_unique,否,,时间点；每组 12 例，按 12 相容（169）,https://www.europepmc.org/article/MED/42514445
-V3-114,35655728,PMC9132641,Contrast Media Mol Imaging,111.82,2,16.29,50,Blood sugar (mmol/L),caption_unique,否,,变量名血糖（连续）；每组 50 例，按 50 相容（5591）,https://www.europepmc.org/article/MED/35655728
-V3-115,35136417,PMC8818402,Comput Math Methods Med,49.8,1,6.5,20,Group B,caption_unique,不确定,,组名未标 n；若 n=20 相容（996）,https://www.europepmc.org/article/MED/35136417
-V3-116,42514445,PMC13414537,Dis Markers,13.5,1,1.1,12,Post-PL,caption_unique,否,,时间点；每组 12 例，按 12 相容（162）,https://www.europepmc.org/article/MED/42514445
-V3-117,35685657,PMC9170518,Contrast Media Mol Imaging,5.94,2,5.0,50,RF,caption_unique,否,,变量名 RF（连续）；每组 50 例，按 50 相容（297）,https://www.europepmc.org/article/MED/35685657
-V3-118,36105938,PMC9467732,Biomed Res Int,39.9,2,10.1,123,Pretest M ± SD,caption_unique,否,,统计标签；每组 123 例，按 123 相容（4908）,https://www.europepmc.org/article/MED/36105938
-V3-119,42514445,PMC13414537,Dis Markers,62.1,1,8.8,20,Value,caption_unique,否,,通用标签；每组 20 例，按 20 相容（1242）,https://www.europepmc.org/article/MED/42514445
-V3-120,36105938,PMC9467732,Biomed Res Int,4.05,2,0.75,123,Posttest M ± SD,caption_unique,否,,统计标签；每组 123 例，按 123 相容（498）,https://www.europepmc.org/article/MED/36105938
+﻿编号,PMID,PMCID,期刊,报告均值,均值小数位,SD,候选样本量n,n的出处(列头或行标签原文),出处类型,Q1_该出处是否为此均值的组样本量(是/否/不确定),Q2_均值乘n能否为整数(能/不能/不确定),备注,全文链接,评审人
+V3-001,36188104,PMC9519294,Comput Math Methods Med,1.89,2,0.68,37,Study group ( n = 37),column_header,是,能,,https://www.europepmc.org/article/MED/36188104,一梦老师
+V3-002,36718494,PMC10088817,Int Wound J,47.12,2,4.38,75,Control group [Deep II degree (n = 75)],column_header,是,能,边界（乘积距整数极近，注意舍入）,https://www.europepmc.org/article/MED/36718494,一梦老师
+V3-003,36213587,PMC9534668,Comput Math Methods Med,0.75,2,0.78,30,P,column_header,不确定,,出处仅为孤立标签，未含 n，需读全文确认该组 n,https://www.europepmc.org/article/MED/36213587,一梦老师
+V3-004,38272791,PMC10794078,Int Wound J,130.0,1,10.1,23,Observation group ( n = 23),column_header,是,能,边界（乘积距整数极近，注意舍入）,https://www.europepmc.org/article/MED/38272791,一梦老师
+V3-005,36188104,PMC9519294,Comput Math Methods Med,0.72,2,0.45,37,Study group ( n = 37),column_header,是,不能,,https://www.europepmc.org/article/MED/36188104,一梦老师
+V3-006,36188104,PMC9519294,Comput Math Methods Med,693.43,2,80.86,37,Study group ( n = 37),column_header,是,能,,https://www.europepmc.org/article/MED/36188104,一梦老师
+V3-007,35789604,PMC9250434,Dis Markers,1.61,2,0.21,32,Tongqiao Biyan Pian ( n = 32),column_header,是,不能,,https://www.europepmc.org/article/MED/35789604,一梦老师
+V3-008,35813410,PMC9259337,Comput Math Methods Med,0.45,2,0.02,60,Research group ( n = 60),column_header,是,能,边界（乘积距整数极近，注意舍入）,https://www.europepmc.org/article/MED/35813410,一梦老师
+V3-009,35860190,PMC9293499,Comput Math Methods Med,2.58,2,0.69,80,Observation group ( n = 80),column_header,是,能,,https://www.europepmc.org/article/MED/35860190,一梦老师
+V3-010,35912144,PMC9337913,Comput Math Methods Med,5.11,2,0.86,39,Control group ( n = 39),column_header,是,不能,,https://www.europepmc.org/article/MED/35912144,一梦老师
+V3-011,36213587,PMC9534668,Comput Math Methods Med,0.23,2,0.37,30,"Post-op 1 day (g/mm 2 , x̅ ± s )",column_header,不确定,,出处为时间点/阶段标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/36213587,一梦老师
+V3-012,36299678,PMC9592187,Comput Math Methods Med,2.07,2,0.51,54,Control group ( n = 54),column_header,是,能,,https://www.europepmc.org/article/MED/36299678,一梦老师
+V3-013,36213587,PMC9534668,Comput Math Methods Med,0.07,2,0.0,30,"Pre-op (g/mm 2 , x̅ ± s )",column_header,不确定,,出处为时间点/阶段标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/36213587,一梦老师
+V3-014,36157208,PMC9492327,Dis Markers,30.29,2,1.23,21,Study ( n = 21),column_header,是,能,,https://www.europepmc.org/article/MED/36157208,一梦老师
+V3-015,36193496,PMC9526591,Dis Markers,0.25,2,0.08,65,Control ( n = 65),column_header,是,能,,https://www.europepmc.org/article/MED/36193496,一梦老师
+V3-016,36718494,PMC10088817,Int Wound J,48.03,2,3.38,77,Study group [severe (n = 77)],column_header,是,能,,https://www.europepmc.org/article/MED/36718494,一梦老师
+V3-017,35860190,PMC9293499,Comput Math Methods Med,18.53,2,2.21,80,Observation group ( n = 80),column_header,是,能,,https://www.europepmc.org/article/MED/35860190,一梦老师
+V3-018,35789604,PMC9250434,Dis Markers,2.62,2,0.22,32,Tongqiao Biyan Pian ( n = 32),column_header,是,能,,https://www.europepmc.org/article/MED/35789604,一梦老师
+V3-019,36188104,PMC9519294,Comput Math Methods Med,2.42,2,0.65,36,Control group ( n = 36),column_header,是,能,,https://www.europepmc.org/article/MED/36188104,一梦老师
+V3-020,36051936,PMC9424036,Contrast Media Mol Imaging,121.51,2,15.369,51,No osseous metastasis ( N = 51),column_header,是,能,边界（乘积距整数极近，注意舍入）,https://www.europepmc.org/article/MED/36051936,一梦老师
+V3-021,35789604,PMC9250434,Dis Markers,30.39,2,1.67,32,Tongqiao Biyan Pian ( n = 32),column_header,是,不能,,https://www.europepmc.org/article/MED/35789604,一梦老师
+V3-022,36118833,PMC9473919,Comput Math Methods Med,20.6,1,4.0,46,Control group ( n = 46),column_header,是,能,,https://www.europepmc.org/article/MED/36118833,一梦老师
+V3-023,36299678,PMC9592187,Comput Math Methods Med,13.43,2,3.88,54,Control group ( n = 54),column_header,是,能,,https://www.europepmc.org/article/MED/36299678,一梦老师
+V3-024,38606653,PMC11009941,Int Wound J,4.27,2,1.36,170,Tailored wound‐centric intervention ( n = 170),column_header,是,能,,https://www.europepmc.org/article/MED/38606653,一梦老师
+V3-025,36158133,PMC9492332,Comput Math Methods Med,18.5,1,13.5,64,Complete compliance ( n = 64),column_header,是,能,边界（乘积距整数极近，注意舍入）,https://www.europepmc.org/article/MED/36158133,一梦老师
+V3-026,40478453,PMC12144064,Dis Markers,23.83,2,3.27,76,100% FiO 2 ( n = 76),column_header,是,能,连续变量,https://www.europepmc.org/article/MED/40478453,一梦老师
+V3-027,41967902,PMC13070664,Int Wound J,13.04,2,3.74,75,Observation group ( N = 75),column_header,是,能,边界（乘积距整数极近，注意舍入）,https://www.europepmc.org/article/MED/41967902,一梦老师
+V3-028,37082189,PMC10113045,Biomed Res Int,0.3,2,0.16,13,sEMG control group ( n = 13),column_header,是,不能,,https://www.europepmc.org/article/MED/37082189,一梦老师
+V3-029,36082154,PMC9448609,Biomed Res Int,48.1,2,22.15,16,Control ( N = 16),column_header,是,不能,,https://www.europepmc.org/article/MED/36082154,一梦老师
+V3-030,36082154,PMC9448609,Biomed Res Int,9.7,1,2.9,34,Total ( N = 34),column_header,是,能,出处为 Total 合计行：若该均值属单臂则此 n 有误，需回全文确认该行确为合计行；,https://www.europepmc.org/article/MED/36082154,一梦老师
+V3-031,35845953,PMC9279063,Biomed Res Int,81.2,1,13.7,30,Group-SD ( n = 30),column_header,是,能,边界（乘积距整数极近，注意舍入）,https://www.europepmc.org/article/MED/35845953,一梦老师
+V3-032,32410922,PMC7201621,Contrast Media Mol Imaging,27.9,1,5.0,112,Group BW ( n = 112),column_header,是,能,,https://www.europepmc.org/article/MED/32410922,一梦老师
+V3-033,40159458,PMC11955250,Int Wound J,6.92,2,2.66,10,Interventional group A,column_header,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/40159458,一梦老师
+V3-034,40159458,PMC11955250,Int Wound J,46.38,2,20.84,10,Interventional group A,column_header,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/40159458,一梦老师
+V3-035,35757477,PMC9225856,Biomed Res Int,1.65,2,0.93,17,Saline group ( n = 17),column_header,是,能,,https://www.europepmc.org/article/MED/35757477,一梦老师
+V3-036,41715039,PMC12922225,Dis Markers,0.95,2,0.34,40,IIV ( n = 40),column_header,是,能,边界（乘积距整数极近，注意舍入）,https://www.europepmc.org/article/MED/41715039,一梦老师
+V3-037,36817862,PMC9937758,Biomed Res Int,19.55,2,1.64,50,Control group ( n = 50),column_header,是,不能,,https://www.europepmc.org/article/MED/36817862,一梦老师
+V3-038,35425838,PMC9005304,Biomed Res Int,1.39,2,0.12,20,Experimental group ( n = 20),column_header,是,不能,,https://www.europepmc.org/article/MED/35425838,一梦老师
+V3-039,35198631,PMC8858717,Biomed Res Int,7.43,2,1.25,90,Treatment group ( n = 90),column_header,是,能,,https://www.europepmc.org/article/MED/35198631,一梦老师
+V3-040,35757477,PMC9225856,Biomed Res Int,1.17,2,0.1,20,Phentolamine+lidocaine group ( n = 20),column_header,是,不能,,https://www.europepmc.org/article/MED/35757477,一梦老师
+V3-041,35341011,PMC8947899,Comput Math Methods Med,1.48,2,0.77,25,Observation group ( n = 25),column_header,是,能,边界（乘积距整数极近，注意舍入）,https://www.europepmc.org/article/MED/35341011,一梦老师
+V3-042,37082189,PMC10113045,Biomed Res Int,31.95,2,17.45,18,Experimental group ( n = 18),column_header,是,不能,,https://www.europepmc.org/article/MED/37082189,一梦老师
+V3-043,37082189,PMC10113045,Biomed Res Int,20.17,2,7.51,16,Control group ( n = 16),column_header,是,不能,,https://www.europepmc.org/article/MED/37082189,一梦老师
+V3-044,36647546,PMC9840547,Biomed Res Int,232.78,2,60.76,25,RIPC group ( n = 25),column_header,是,不能,,https://www.europepmc.org/article/MED/36647546,一梦老师
+V3-045,37082189,PMC10113045,Biomed Res Int,19.0,2,6.29,17,Experimental group ( n = 17),column_header,是,能,边界（乘积距整数极近，注意舍入）,https://www.europepmc.org/article/MED/37082189,一梦老师
+V3-046,35669367,PMC9166957,Comput Math Methods Med,4.521,3,0.272,52,Observation group ( n = 52),column_header,是,不能,,https://www.europepmc.org/article/MED/35669367,一梦老师
+V3-047,35909493,PMC9328978,Biomed Res Int,0.2,2,1.08,17,CG ( n = 17),column_header,是,不能,,https://www.europepmc.org/article/MED/35909493,一梦老师
+V3-048,35414801,PMC8977294,Contrast Media Mol Imaging,37.89,2,4.29,60,H2H group ( n = 60),column_header,是,不能,,https://www.europepmc.org/article/MED/35414801,一梦老师
+V3-049,37082189,PMC10113045,Biomed Res Int,23.25,2,9.05,16,Control group ( n = 16),column_header,是,能,边界（乘积距整数极近，注意舍入）,https://www.europepmc.org/article/MED/37082189,一梦老师
+V3-050,37574848,PMC10681464,Int Wound J,31.21,2,4.97,49,Study group ( n = 49),column_header,是,不能,,https://www.europepmc.org/article/MED/37574848,一梦老师
+V3-051,36226241,PMC9550492,Comput Math Methods Med,8.25,2,2.02,63,Benefit,row_label,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/36226241,一梦老师
+V3-052,36247849,PMC9534652,Contrast Media Mol Imaging,61.47,2,10.29,61,KPS score,row_label,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/36247849,一梦老师
+V3-053,38468432,PMC10928246,Int Wound J,54.69,2,6.81,20,AN,row_label,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/38468432,一梦老师
+V3-054,36247849,PMC9534652,Contrast Media Mol Imaging,23.15,2,3.61,61,NTx (nmol/L),row_label,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/36247849,一梦老师
+V3-055,36158118,PMC9507657,Comput Math Methods Med,5.84,2,1.21,50,After intubation 24 h,row_label,不确定,,出处为时间点/阶段标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/36158118,一梦老师
+V3-056,35912151,PMC9337927,Comput Math Methods Med,105.38,2,19.03,92,GRACE score,row_label,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/35912151,一梦老师
+V3-057,36035303,PMC9410929,Comput Math Methods Med,67.73,2,5.48,51,Before nursing (points),row_label,不确定,,出处为时间点/阶段标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/36035303,一梦老师
+V3-058,35694708,PMC9177298,Contrast Media Mol Imaging,7.12,2,1.69,78,Before treatment,row_label,不确定,,出处为时间点/阶段标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/35694708,一梦老师
+V3-059,35919499,PMC9293535,Contrast Media Mol Imaging,9.21,2,0.62,50,Bacillus lactis (Ig CF/g),row_label,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/35919499,一梦老师
+V3-060,35770127,PMC9236781,Comput Math Methods Med,59.54,2,13.19,39,Time to answer alarm(s),row_label,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/35770127,一梦老师
+V3-061,36226241,PMC9550492,Comput Math Methods Med,8.16,2,2.09,63,Benefit,row_label,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/36226241,一梦老师
+V3-062,35655483,PMC9152411,Biomed Res Int,34.22,2,4.12,52,Depression,row_label,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/35655483,一梦老师
+V3-063,36082065,PMC9427318,Contrast Media Mol Imaging,35.33,2,2.01,49,After therapy,row_label,不确定,,出处为时间点/阶段标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/36082065,一梦老师
+V3-064,35655483,PMC9152411,Biomed Res Int,32.41,2,3.06,52,Observation group (52),row_label,是,不能,出处为行标签括号数字，按该行观察例数处理,https://www.europepmc.org/article/MED/35655483,一梦老师
+V3-065,36247849,PMC9534652,Contrast Media Mol Imaging,60.09,2,11.05,61,KPS score,row_label,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/36247849,一梦老师
+V3-066,38572781,PMC10993332,Int Wound J,57.13,2,6.04,30,BN,row_label,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/38572781,一梦老师
+V3-067,35912158,PMC9337933,Comput Math Methods Med,58.38,2,6.48,29,Before intervention,row_label,不确定,,出处为时间点/阶段标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/35912158,一梦老师
+V3-068,36035303,PMC9410929,Comput Math Methods Med,118.19,2,7.25,51,After 1 week of nursing,row_label,不确定,,出处为时间点/阶段标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/36035303,一梦老师
+V3-069,36158127,PMC9499753,Comput Math Methods Med,36.63,2,8.32,40,Average age (years),row_label,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/36158127,一梦老师
+V3-070,35607441,PMC9124088,Dis Markers,136.62,2,9.97,87,After nursing,row_label,不确定,,出处为时间点/阶段标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/35607441,一梦老师
+V3-071,36132088,PMC9484896,Biomed Res Int,40.86,2,0.72,42,Time,row_label,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/36132088,一梦老师
+V3-072,36262979,PMC9553477,Contrast Media Mol Imaging,53.66,2,5.5,52,SDS,row_label,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/36262979,一梦老师
+V3-073,36262979,PMC9553477,Contrast Media Mol Imaging,6.52,2,1.72,52,Living ability,row_label,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/36262979,一梦老师
+V3-074,36132088,PMC9484896,Biomed Res Int,31.04,2,0.67,42,Time,row_label,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/36132088,一梦老师
+V3-075,36262979,PMC9553477,Contrast Media Mol Imaging,6.12,2,1.37,52,Care and interest,row_label,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/36262979,一梦老师
+V3-076,35685661,PMC9170458,Contrast Media Mol Imaging,42.35,2,10.24,34,IL-6,row_label,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/35685661,一梦老师
+V3-077,35685661,PMC9170458,Contrast Media Mol Imaging,0.33,2,0.09,34,After treatment,row_label,不确定,,出处为时间点/阶段标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/35685661,一梦老师
+V3-078,36132088,PMC9484896,Biomed Res Int,742.35,2,92.64,42,a p,row_label,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/36132088,一梦老师
+V3-079,41734913,PMC12932018,Int Wound J,41.2,1,22.1,58,Control group,row_label,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/41734913,一梦老师
+V3-080,35280707,PMC8896927,Contrast Media Mol Imaging,73.55,2,4.55,68,Diastolic blood pressure (mmHg),row_label,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/35280707,一梦老师
+V3-081,35280707,PMC8896927,Contrast Media Mol Imaging,18.25,2,1.27,68,Respiratory rate (f/min −1 ),row_label,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/35280707,一梦老师
+V3-082,34976108,PMC8716213,Comput Math Methods Med,7.46,2,1.02,75,TG,row_label,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/34976108,一梦老师
+V3-083,36647546,PMC9840547,Biomed Res Int,104.72,2,8.04,25,T3,row_label,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/36647546,一梦老师
+V3-084,41734913,PMC12932018,Int Wound J,41.7,1,21.5,80,Control group,row_label,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/41734913,一梦老师
+V3-085,41734913,PMC12932018,Int Wound J,63.8,1,20.9,35,HBO group,row_label,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/41734913,一梦老师
+V3-086,36132088,PMC9484896,Biomed Res Int,1.21,2,0.28,42,Group,row_label,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/36132088,一梦老师
+V3-087,35685661,PMC9170458,Contrast Media Mol Imaging,26.54,2,7.01,34,After treatment,row_label,不确定,,出处为时间点/阶段标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/35685661,一梦老师
+V3-088,34976108,PMC8716213,Comput Math Methods Med,2.04,2,0.89,75,Observation group ( n = 75),row_label,是,能,边界（乘积距整数极近，注意舍入）,https://www.europepmc.org/article/MED/34976108,一梦老师
+V3-089,35685654,PMC9167137,Contrast Media Mol Imaging,23.34,2,2.41,30,BMI (kg/m 2 ),row_label,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/35685654,一梦老师
+V3-090,35909493,PMC9328978,Biomed Res Int,1.6,2,0.51,15,T1,row_label,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/35909493,一梦老师
+V3-091,35924272,PMC9343183,Biomed Res Int,1.98,2,0.74,200,Sleeping drug,caption_unique,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/35924272,一梦老师
+V3-092,35941979,PMC9356888,Biomed Res Int,83.7,1,11.5,8,Indicators,caption_unique,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/35941979,一梦老师
+V3-093,35941979,PMC9356888,Biomed Res Int,89.3,1,6.8,8,Traditional training group,caption_unique,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/35941979,一梦老师
+V3-094,36051926,PMC9410831,Contrast Media Mol Imaging,1.71,2,0.32,50,DAO (U/ml),caption_unique,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/36051926,一梦老师
+V3-095,35036429,PMC8754617,Biomed Res Int,172.5,2,2.78,36,SBP,caption_unique,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/35036429,一梦老师
+V3-096,35941979,PMC9356888,Biomed Res Int,90.3,1,8.7,8,Indicators,caption_unique,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/35941979,一梦老师
+V3-097,35036429,PMC8754617,Biomed Res Int,133.75,2,9.77,36,DBP,caption_unique,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/35036429,一梦老师
+V3-098,35941979,PMC9356888,Biomed Res Int,90.3,1,9.4,15,Indicators,caption_unique,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/35941979,一梦老师
+V3-099,35036429,PMC8754617,Biomed Res Int,137.08,2,14.45,36,DBP,caption_unique,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/35036429,一梦老师
+V3-100,36051926,PMC9410831,Contrast Media Mol Imaging,1.82,2,0.32,50,D-Lactate (ng/ml),caption_unique,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/36051926,一梦老师
+V3-101,35685671,PMC9167092,Contrast Media Mol Imaging,23.5,2,3.42,50,After treatment,caption_unique,不确定,,出处为时间点/阶段标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/35685671,一梦老师
+V3-102,35941979,PMC9356888,Biomed Res Int,66.2,1,10.4,7,Indicators,caption_unique,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/35941979,一梦老师
+V3-103,35036429,PMC8754617,Biomed Res Int,170.08,2,4.31,36,SBP,caption_unique,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/35036429,一梦老师
+V3-104,36072634,PMC9398816,Contrast Media Mol Imaging,1.7,2,0.41,46,miR-34mRNA,caption_unique,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/36072634,一梦老师
+V3-105,36072634,PMC9398816,Contrast Media Mol Imaging,10.51,2,1.44,46,Time point,caption_unique,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/36072634,一梦老师
+V3-106,36105938,PMC9467732,Biomed Res Int,29.65,2,6.36,123,Pretest M ± SD,caption_unique,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/36105938,一梦老师
+V3-107,42319445,PMC13282357,Dis Markers,77.1,1,6.2,9,Mean ± SD,caption_unique,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/42319445,一梦老师
+V3-108,35136417,PMC8818402,Comput Math Methods Med,9.8,1,2.6,40,Group A,caption_unique,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/35136417,一梦老师
+V3-109,42514445,PMC13414537,Dis Markers,2.07,2,0.2,12,Post-WB,caption_unique,不确定,,出处为时间点/阶段标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/42514445,一梦老师
+V3-110,42514445,PMC13414537,Dis Markers,1.9,1,0.2,12,Post-PL,caption_unique,不确定,,出处为时间点/阶段标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/42514445,一梦老师
+V3-111,36105938,PMC9467732,Biomed Res Int,3.23,2,1.04,123,Posttest M ± SD,caption_unique,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/36105938,一梦老师
+V3-112,36105938,PMC9467732,Biomed Res Int,21.2,2,7.65,123,Posttest M ± SD,caption_unique,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/36105938,一梦老师
+V3-113,42514445,PMC13414537,Dis Markers,14.1,1,3.8,12,Pre-PL,caption_unique,不确定,,出处为时间点/阶段标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/42514445,一梦老师
+V3-114,35655728,PMC9132641,Contrast Media Mol Imaging,111.82,2,16.29,50,Blood sugar (mmol/L),caption_unique,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/35655728,一梦老师
+V3-115,35136417,PMC8818402,Comput Math Methods Med,49.8,1,6.5,20,Group B,caption_unique,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/35136417,一梦老师
+V3-116,42514445,PMC13414537,Dis Markers,13.5,1,1.1,12,Post-PL,caption_unique,不确定,,出处为时间点/阶段标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/42514445,一梦老师
+V3-117,35685657,PMC9170518,Contrast Media Mol Imaging,5.94,2,5.0,50,RF,caption_unique,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/35685657,一梦老师
+V3-118,36105938,PMC9467732,Biomed Res Int,39.9,2,10.1,123,Pretest M ± SD,caption_unique,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/36105938,一梦老师
+V3-119,42514445,PMC13414537,Dis Markers,62.1,1,8.8,20,Value,caption_unique,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/42514445,一梦老师
+V3-120,36105938,PMC9467732,Biomed Res Int,4.05,2,0.75,123,Posttest M ± SD,caption_unique,不确定,,出处仅变量/组名标签，未含 n 标注，需读全文确认该组 n,https://www.europepmc.org/article/MED/36105938,一梦老师
