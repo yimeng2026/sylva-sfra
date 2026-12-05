@@ -1,0 +1,17 @@
+{
+ "dry_run": true,
+ "rows": 120,
+ "source_is_group_size": {
+  "blank": 120
+ },
+ "source_is_group_size_rate": 0.0,
+ "q2_program_agreement": "0/0",
+ "mismatches": [],
+ "source_verified_cells": 0,
+ "scorable_papers": 0,
+ "within_journal_auc": null,
+ "permutation_p": null,
+ "KILL": "INSUFFICIENT",
+ "compare_v1_precision": 0.843,
+ "note": "第三批金标=出处含义是否真为该组样本量；v2 的 n 来源正确率与人工核对后精确率一并报告"
+}
