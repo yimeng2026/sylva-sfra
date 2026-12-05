@@ -1,0 +1,13 @@
+{
+ "layer": "column_header",
+ "auto_redflags": 19,
+ "source_x_arith_upper(=headline口径)": 16,
+ "precision_upper": 0.842,
+ "var_integer": 2,
+ "var_continuous": 7,
+ "var_unknown": 10,
+ "STRICT_true_redflags(来源&整数&算术)": 2,
+ "precision_strict": 0.105,
+ "sens_drop_unknown": 0.222,
+ "headline_84_3_restatement": "84.3%/84.2% is source×arith only; after requiring GRIM-applicable (integer) variables via human labels, usable precision ~10.5% (2/19), 22% if unknowns excluded."
+}
