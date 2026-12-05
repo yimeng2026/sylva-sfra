@@ -1,0 +1,15 @@
+{
+ "attested_cells": 3498,
+ "papers": 171,
+ "sampled": 120,
+ "by_method": {
+  "column_header": 50,
+  "row_label": 40,
+  "caption_unique": 30
+ },
+ "by_label": {
+  "problematic": 60,
+  "clean": 60
+ },
+ "blinding_leak": 0
+}

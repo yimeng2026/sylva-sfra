@@ -1,0 +1,133 @@
+{
+ "reconciliation": {
+  "0": {
+   "same_n": 132,
+   "refuses": 163,
+   "diff_n": 32
+  },
+  "1": {
+   "refuses": 377,
+   "same_n": 172,
+   "diff_n": 1
+  }
+ },
+ "totals": {
+  "same_n": 304,
+  "diff_n": 33,
+  "refuses": 540,
+  "absent": 0
+ },
+ "true_flags_total": 550,
+ "true_flags_same_n": 172,
+ "true_flags_survival_rate": 0.3127,
+ "diff_n_examples": [
+  {
+   "pmid": "35280707",
+   "mean": 46.72,
+   "v1_n": 31,
+   "v2_n": 68,
+   "v2_method": "row_label",
+   "verdict": "0",
+   "flag1": true
+  },
+  {
+   "pmid": "35280707",
+   "mean": 125.33,
+   "v1_n": 31,
+   "v2_n": 68,
+   "v2_method": "row_label",
+   "verdict": "1",
+   "flag1": true
+  },
+  {
+   "pmid": "35280707",
+   "mean": 47.21,
+   "v1_n": 32,
+   "v2_n": 68,
+   "v2_method": "row_label",
+   "verdict": "0",
+   "flag1": true
+  },
+  {
+   "pmid": "35280707",
+   "mean": 126.24,
+   "v1_n": 32,
+   "v2_n": 68,
+   "v2_method": "row_label",
+   "verdict": "0",
+   "flag1": true
+  },
+  {
+   "pmid": "35633927",
+   "mean": 37.23,
+   "v1_n": 29,
+   "v2_n": 125,
+   "v2_method": "row_label",
+   "verdict": "0",
+   "flag1": true
+  },
+  {
+   "pmid": "35633927",
+   "mean": 36.13,
+   "v1_n": 25,
+   "v2_n": 112,
+   "v2_method": "row_label",
+   "verdict": "0",
+   "flag1": true
+  },
+  {
+   "pmid": "35633927",
+   "mean": 6.87,
+   "v1_n": 25,
+   "v2_n": 112,
+   "v2_method": "row_label",
+   "verdict": "0",
+   "flag1": true
+  },
+  {
+   "pmid": "35633927",
+   "mean": 26.59,
+   "v1_n": 29,
+   "v2_n": 125,
+   "v2_method": "row_label",
+   "verdict": "0",
+   "flag1": false
+  },
+  {
+   "pmid": "35633927",
+   "mean": 6.86,
+   "v1_n": 29,
+   "v2_n": 125,
+   "v2_method": "row_label",
+   "verdict": "0",
+   "flag1": false
+  },
+  {
+   "pmid": "35633927",
+   "mean": 26.6,
+   "v1_n": 25,
+   "v2_n": 112,
+   "v2_method": "row_label",
+   "verdict": "0",
+   "flag1": false
+  },
+  {
+   "pmid": "35685657",
+   "mean": 9.82,
+   "v1_n": 3,
+   "v2_n": 50,
+   "v2_method": "caption_unique",
+   "verdict": "0",
+   "flag1": true
+  },
+  {
+   "pmid": "35756401",
+   "mean": 26.31,
+   "v1_n": 24,
+   "v2_n": 50,
+   "v2_method": "row_label",
+   "verdict": "0",
+   "flag1": true
+  }
+ ]
+}

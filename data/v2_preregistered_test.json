@@ -1,0 +1,22 @@
+{
+ "requirement": ">=150 scorable papers",
+ "met": true,
+ "scorable_papers": 167,
+ "labelled_papers": 1366,
+ "coverage": 0.1223,
+ "problematic_papers": 88,
+ "clean_papers": 79,
+ "attested_cells": 3494,
+ "flags": 1061,
+ "mean_incompat_problematic": 0.3224,
+ "mean_incompat_clean": 0.2294,
+ "within_journal_auc": 0.5771,
+ "permutation_p": 0.0514,
+ "null_band95": [
+  0.407,
+  0.5908
+ ],
+ "comparable_pairs": 1382,
+ "KILL": "FAIL",
+ "rule": "perm p<0.05 AND AUC-0.5>0.10, fixed before running"
+}

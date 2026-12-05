@@ -1,0 +1,19 @@
+{
+ "labelled": 1366,
+ "scorable": 167,
+ "by_label": {
+  "problematic": 88,
+  "clean": 79
+ },
+ "by_journal": {
+  "Comput Math Methods Med": 42,
+  "Biomed Res Int": 44,
+  "Contrast Media Mol Imaging": 33,
+  "Dis Markers": 15,
+  "Int Wound J": 30,
+  "F1000Res": 1,
+  "Middle East Afr J Ophthalmol": 1,
+  "Arch Iran Med": 1
+ },
+ "requirement_met": true
+}

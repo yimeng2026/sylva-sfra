@@ -1,0 +1,121 @@
+﻿编号,原pmid,组别,出处,n,grim,method
+V3-001,36188104,problematic,Study group ( n = 37),37,compatible,column_header
+V3-002,36718494,problematic,Control group [Deep II degree (n = 75)],75,compatible,column_header
+V3-003,36213587,problematic,P,30,incompatible,column_header
+V3-004,38272791,problematic,Observation group ( n = 23),23,compatible,column_header
+V3-005,36188104,problematic,Study group ( n = 37),37,incompatible,column_header
+V3-006,36188104,problematic,Study group ( n = 37),37,compatible,column_header
+V3-007,35789604,problematic,Tongqiao Biyan Pian ( n = 32),32,incompatible,column_header
+V3-008,35813410,problematic,Research group ( n = 60),60,compatible,column_header
+V3-009,35860190,problematic,Observation group ( n = 80),80,compatible,column_header
+V3-010,35912144,problematic,Control group ( n = 39),39,incompatible,column_header
+V3-011,36213587,problematic,"Post-op 1 day (g/mm 2 , x̅ ± s )",30,compatible,column_header
+V3-012,36299678,problematic,Control group ( n = 54),54,compatible,column_header
+V3-013,36213587,problematic,"Pre-op (g/mm 2 , x̅ ± s )",30,compatible,column_header
+V3-014,36157208,problematic,Study ( n = 21),21,compatible,column_header
+V3-015,36193496,problematic,Control ( n = 65),65,compatible,column_header
+V3-016,36718494,problematic,Study group [severe (n = 77)],77,compatible,column_header
+V3-017,35860190,problematic,Observation group ( n = 80),80,compatible,column_header
+V3-018,35789604,problematic,Tongqiao Biyan Pian ( n = 32),32,compatible,column_header
+V3-019,36188104,problematic,Control group ( n = 36),36,compatible,column_header
+V3-020,36051936,problematic,No osseous metastasis ( N = 51),51,compatible,column_header
+V3-021,35789604,problematic,Tongqiao Biyan Pian ( n = 32),32,incompatible,column_header
+V3-022,36118833,problematic,Control group ( n = 46),46,compatible,column_header
+V3-023,36299678,problematic,Control group ( n = 54),54,compatible,column_header
+V3-024,38606653,problematic,Tailored wound‐centric intervention ( n = 170),170,compatible,column_header
+V3-025,36158133,problematic,Complete compliance ( n = 64),64,compatible,column_header
+V3-026,40478453,clean,100% FiO 2 ( n = 76),76,compatible,column_header
+V3-027,41967902,clean,Observation group ( N = 75),75,compatible,column_header
+V3-028,37082189,clean,sEMG control group ( n = 13),13,incompatible,column_header
+V3-029,36082154,clean,Control ( N = 16),16,incompatible,column_header
+V3-030,36082154,clean,Total ( N = 34),34,compatible,column_header
+V3-031,35845953,clean,Group-SD ( n = 30),30,compatible,column_header
+V3-032,32410922,clean,Group BW ( n = 112),112,compatible,column_header
+V3-033,40159458,clean,Interventional group A,10,incompatible,column_header
+V3-034,40159458,clean,Interventional group A,10,incompatible,column_header
+V3-035,35757477,clean,Saline group ( n = 17),17,compatible,column_header
+V3-036,41715039,clean,IIV ( n = 40),40,compatible,column_header
+V3-037,36817862,clean,Control group ( n = 50),50,incompatible,column_header
+V3-038,35425838,clean,Experimental group ( n = 20),20,incompatible,column_header
+V3-039,35198631,clean,Treatment group ( n = 90),90,compatible,column_header
+V3-040,35757477,clean,Phentolamine+lidocaine group ( n = 20),20,incompatible,column_header
+V3-041,35341011,clean,Observation group ( n = 25),25,compatible,column_header
+V3-042,37082189,clean,Experimental group ( n = 18),18,incompatible,column_header
+V3-043,37082189,clean,Control group ( n = 16),16,incompatible,column_header
+V3-044,36647546,clean,RIPC group ( n = 25),25,incompatible,column_header
+V3-045,37082189,clean,Experimental group ( n = 17),17,compatible,column_header
+V3-046,35669367,clean,Observation group ( n = 52),52,incompatible,column_header
+V3-047,35909493,clean,CG ( n = 17),17,incompatible,column_header
+V3-048,35414801,clean,H2H group ( n = 60),60,incompatible,column_header
+V3-049,37082189,clean,Control group ( n = 16),16,compatible,column_header
+V3-050,37574848,clean,Study group ( n = 49),49,incompatible,column_header
+V3-051,36226241,problematic,Benefit,63,compatible,row_label
+V3-052,36247849,problematic,KPS score,61,incompatible,row_label
+V3-053,38468432,problematic,AN,20,incompatible,row_label
+V3-054,36247849,problematic,NTx (nmol/L),61,compatible,row_label
+V3-055,36158118,problematic,After intubation 24 h,50,compatible,row_label
+V3-056,35912151,problematic,GRACE score,92,compatible,row_label
+V3-057,36035303,problematic,Before nursing (points),51,compatible,row_label
+V3-058,35694708,problematic,Before treatment,78,compatible,row_label
+V3-059,35919499,problematic,Bacillus lactis (Ig CF/g),50,incompatible,row_label
+V3-060,35770127,problematic,Time to answer alarm(s),39,compatible,row_label
+V3-061,36226241,problematic,Benefit,63,compatible,row_label
+V3-062,35655483,problematic,Depression,52,incompatible,row_label
+V3-063,36082065,problematic,After therapy,49,compatible,row_label
+V3-064,35655483,problematic,Observation group (52),52,incompatible,row_label
+V3-065,36247849,problematic,KPS score,61,incompatible,row_label
+V3-066,38572781,problematic,BN,30,compatible,row_label
+V3-067,35912158,problematic,Before intervention,29,compatible,row_label
+V3-068,36035303,problematic,After 1 week of nursing,51,incompatible,row_label
+V3-069,36158127,problematic,Average age (years),40,compatible,row_label
+V3-070,35607441,problematic,After nursing,87,compatible,row_label
+V3-071,36132088,clean,Time,42,compatible,row_label
+V3-072,36262979,clean,SDS,52,incompatible,row_label
+V3-073,36262979,clean,Living ability,52,compatible,row_label
+V3-074,36132088,clean,Time,42,incompatible,row_label
+V3-075,36262979,clean,Care and interest,52,compatible,row_label
+V3-076,35685661,clean,IL-6,34,compatible,row_label
+V3-077,35685661,clean,After treatment,34,incompatible,row_label
+V3-078,36132088,clean,a p,42,incompatible,row_label
+V3-079,41734913,clean,Control group,58,compatible,row_label
+V3-080,35280707,clean,Diastolic blood pressure (mmHg),68,incompatible,row_label
+V3-081,35280707,clean,Respiratory rate (f/min −1 ),68,compatible,row_label
+V3-082,34976108,clean,TG,75,incompatible,row_label
+V3-083,36647546,clean,T3,25,compatible,row_label
+V3-084,41734913,clean,Control group,80,compatible,row_label
+V3-085,41734913,clean,HBO group,35,compatible,row_label
+V3-086,36132088,clean,Group,42,compatible,row_label
+V3-087,35685661,clean,After treatment,34,incompatible,row_label
+V3-088,34976108,clean,Observation group ( n = 75),75,compatible,row_label
+V3-089,35685654,clean,BMI (kg/m 2 ),30,incompatible,row_label
+V3-090,35909493,clean,T1,15,compatible,row_label
+V3-091,35924272,problematic,Sleeping drug,200,compatible,caption_unique
+V3-092,35941979,problematic,Indicators,8,compatible,caption_unique
+V3-093,35941979,problematic,Traditional training group,8,compatible,caption_unique
+V3-094,36051926,problematic,DAO (U/ml),50,incompatible,caption_unique
+V3-095,35036429,problematic,SBP,36,compatible,caption_unique
+V3-096,35941979,problematic,Indicators,8,compatible,caption_unique
+V3-097,35036429,problematic,DBP,36,compatible,caption_unique
+V3-098,35941979,problematic,Indicators,15,compatible,caption_unique
+V3-099,35036429,problematic,DBP,36,compatible,caption_unique
+V3-100,36051926,problematic,D-Lactate (ng/ml),50,compatible,caption_unique
+V3-101,35685671,problematic,After treatment,50,compatible,caption_unique
+V3-102,35941979,problematic,Indicators,7,incompatible,caption_unique
+V3-103,35036429,problematic,SBP,36,compatible,caption_unique
+V3-104,36072634,problematic,miR-34mRNA,46,compatible,caption_unique
+V3-105,36072634,problematic,Time point,46,incompatible,caption_unique
+V3-106,36105938,clean,Pretest M ± SD,123,compatible,caption_unique
+V3-107,42319445,clean,Mean ± SD,9,compatible,caption_unique
+V3-108,35136417,clean,Group A,40,compatible,caption_unique
+V3-109,42514445,clean,Post-WB,12,incompatible,caption_unique
+V3-110,42514445,clean,Post-PL,12,compatible,caption_unique
+V3-111,36105938,clean,Posttest M ± SD,123,compatible,caption_unique
+V3-112,36105938,clean,Posttest M ± SD,123,compatible,caption_unique
+V3-113,42514445,clean,Pre-PL,12,compatible,caption_unique
+V3-114,35655728,clean,Blood sugar (mmol/L),50,compatible,caption_unique
+V3-115,35136417,clean,Group B,20,compatible,caption_unique
+V3-116,42514445,clean,Post-PL,12,compatible,caption_unique
+V3-117,35685657,clean,RF,50,compatible,caption_unique
+V3-118,36105938,clean,Pretest M ± SD,123,compatible,caption_unique
+V3-119,42514445,clean,Value,20,compatible,caption_unique
+V3-120,36105938,clean,Posttest M ± SD,123,compatible,caption_unique
