@@ -1,0 +1,44 @@
+{
+ "Human_vs_Yuanbao": {
+  "n": 70,
+  "kappa_3class": 0.045,
+  "agree3": 0.086,
+  "kappa_reliable": 0.85,
+  "agree2": 0.986,
+  "grade3": "slight",
+  "grade_rel": "substantial",
+  "confusion": {
+   "H=不确定|AI=否": 63,
+   "H=不确定|AI=是": 1,
+   "H=否|AI=否": 3,
+   "H=是|AI=是": 3
+  }
+ },
+ "Human_vs_QwenWork": {
+  "n": 70,
+  "kappa_3class": 0.483,
+  "agree3": 0.943,
+  "kappa_reliable": 0.793,
+  "agree2": 0.986,
+  "grade3": "moderate",
+  "grade_rel": "substantial",
+  "confusion": {
+   "H=不确定|AI=不确定": 64,
+   "H=否|AI=不确定": 3,
+   "H=是|AI=不确定": 1,
+   "H=是|AI=是": 2
+  }
+ },
+ "human_var_type": {
+  "未明": 39,
+  "整数": 9,
+  "连续": 22
+ },
+ "human_true_n_filled": 68,
+ "yes_count_on_70rows": {
+  "Yuanbao": 4,
+  "QwenWork": 2,
+  "Human": 3
+ },
+ "human_uncertain_count": 64
+}
