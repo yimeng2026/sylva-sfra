@@ -1,0 +1,15 @@
+header: 编号 | PMID | 期刊 | 分组 | 均值 | 小数位 | 样本量n | 配对方式 | GRIM自动判定 | 原文片段 | 所在行 | 请核对_真不可能填1_配错n填0_拿不准填2
+cols: pmid=1 jour=2 grp=3 auto=8 hum=11
+papers with human check: 154
+gold meta: 1438
+ria scored papers (gpt): 1438
+analysis set n = 154  (retracted 101 / clean 53)
+journals: Comput Math Methods Med:64, Contrast Media Mol Imaging:36, Biomed Res Int:33, Dis Markers:11, Int Wound J:10
+usable strata: 3
+stratified AUC: RIA=0.607  GRIM_rate=0.649  GRIM_binary=0.639  combo(rank-sum)=0.655
+Spearman(RIA, GRIM_rate) = 0.178
+paired bootstrap ΔAUC(combo - best single) = +0.0014  95%CI [-0.0635,+0.0604]
+permutation p (combo > RIA alone, within-journal shuffle) = 0.0130   perm-null mean=0.559
+RQ-F3a: FAIL   RQ-F3b: perm p=0.0130 (sig)   VERDICT: NO-ADDITIONAL-SIGNAL
+RQ-F3c: RIA下半区内的撤稿论文 35 篇, 其中 GRIM 真红旗覆盖 22 篇 (覆盖率 62.86%)
+        全体撤稿论文 GRIM 红旗基率 = 71.29%  -> 残差区覆盖不高于基率

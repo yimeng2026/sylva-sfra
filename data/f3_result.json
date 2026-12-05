@@ -1,0 +1,26 @@
+{
+ "n_papers": 154,
+ "n_retracted": 101,
+ "strata": 3,
+ "auc_ria": 0.6073059021179322,
+ "auc_grim_rate": 0.6486435869894517,
+ "auc_grim_binary": 0.6388316946211683,
+ "auc_combo": 0.6551240739210664,
+ "auc_combo_ria2x": 0.658397917871602,
+ "spearman": 0.17771918151424793,
+ "diff_mean": 0.0013992406678023238,
+ "ci": [
+  -0.06352456956165799,
+  0.06039649759252852
+ ],
+ "perm_p": 0.012987012987012988,
+ "F3a": "FAIL",
+ "verdict": "NO-ADDITIONAL-SIGNAL",
+ "residual_cover": {
+  "n_in_low_ria_retracted": 35,
+  "grim_covered": 22,
+  "cover_rate": 0.6285714285714286,
+  "base_rate": 0.7128712871287128
+ },
+ "model": "gpt-5.4 RIA (ria_cache) x GRIM human-verified (877 rows/154 papers)"
+}

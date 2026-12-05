@@ -84,9 +84,23 @@ PubMed 年份+期刊双重匹配金标：撤稿高发期刊（Comput Math Method
 ### 3.4 假阳性结构（可解释、可教）
 自动红旗假阳性集中于四类 n 误配：全表 N（应每组 n）、男/女例数（应组 n）、表内计数列、日期串（"06"=第 6 天）。升级口径（正确 n 重算）把其中 6 行（63/96/173/174/176/177）确认为**修正后仍不相容**的真红旗，把 16 行（57/83–88/95/97/98/172/175/188–190）确认为**修正后相容**的假红旗——说明"配错 n"不等于"无信号"，也不等于"有造假"，必须重算。
 
+### 3.5 与 LLM-RIA 的互补性检验（F3，预注册判据）
+以 154 篇人工核对论文为分析集（撤稿 101/正常 53；gpt-5.4 RIA 分数取自本生态 `ria_cache`），比较三种期刊内分层 AUC：
+
+| 信号 | 期刊内分层 AUC |
+|---|---|
+| LLM-RIA（题录+摘要语义判断） | 0.607 |
+| **GRIM 人工核对不相容率** | **0.649** |
+| GRIM 二值（≥1 真红旗） | 0.639 |
+| 融合（期刊内百分位 rank-sum） | 0.655 |
+
+两信号近乎独立（Spearman ρ=0.18），满足互补前提；融合显著优于 RIA 单独（期刊内置换 p=0.013），但**融合 − 最佳单信号（GRIM）的配对 bootstrap ΔAUC=+0.001，95%CI [−0.064, +0.060] → CI 下界未过 0，按预注册 KILL 判 F3a=FAIL，判定 NO-ADDITIONAL-SIGNAL**。残差分析同样不支持互补：RIA 下半区的 35 篇撤稿论文中 GRIM 真红旗覆盖 62.9%，**低于**全体撤稿论文的 71.3% 基率——GRIM 并不能专门捞回 RIA 漏掉的撤稿论文。
+
+**意外发现（如实报告）**：在该人工核对子集上，确定性法证（GRIM 0.649）略优于语义判官（RIA 0.607），与本生态"LLM 语义信号为主、法证为辅"的默认排序相反。差异量（0.04）远小于各自 CI 宽度，不能据此下"法证更强"的结论，但它说明：**当 GRIM 的输入经人工核对提纯后，其信号是真实的、且与 LLM 信号不同源**——这正是姊妹篇（集成不敌最佳单模型）给出的"除非残差互补，否则不要集成"的又一实例，只不过这里最佳单信号换了人。
+
 ## 4. 讨论
 1. **与原始文献的告诫完全同调**：Brown & Heathers 声明 GRIM 是"找错误不是定罪"、n>100 粒度失效、须人工复核；Nature 对 statcheck 的报道同样强调假阳性与人工确认。本文给出该告诫在**生物医学撤稿文献**上的首个定量版本：精确率 ≈90%（红旗多为真不相容），**判别力为零**（正常试验同样不相容）。
-2. **GRIM 的正确定位**：人工复核前的**一致性红旗生成器/排序信号**，与 LLM-RIA 语义信号互补的可能性（残差相关性未测，留 F3）。不可作为独立造假判据——这与本生态 RIA 主论文"只能预筛不能独立判定"的结论同构。
+2. **GRIM 的正确定位**：人工复核前的**一致性红旗生成器/排序信号**。与 LLM-RIA 的互补性已实测（§3.5/F3）：两信号近乎独立（ρ=0.18）且融合显著优于 RIA 单独，但**不优于最佳单信号 GRIM**——预注册判据下互补不成立；残差覆盖亦低于基率。不可作为独立造假判据——这与本生态 RIA 主论文"只能预筛不能独立判定"的结论同构。
 3. **两个人工协议要素被量化**：(i) "配错 n 用正确 n 重算"避免把误配一律判 0 造成的信号损失；(ii) "整数变量限定"使 p 从 0.140→0.080，方向正确但未过线——提示撤稿高发期刊的**整体统计草率（sloppiness）**才是不相容主因，而非撤稿特异。
 4. **负结果链**：本文是继 FLORA 引擎层、RIA 基率、集成校准、自动配对之后的又一"协议抓住过度声称"案例；与 Calpha `head_only_control`、resTrain 边界共同构成"语言/确定性信号 ≠ 判别力"的外部佐证群。
 
@@ -96,9 +110,10 @@ PubMed 年份+期刊双重匹配金标：撤稿高发期刊（Comput Math Method
 - 人工核对虽 100% 覆盖，但单人核对（GLM 辅助），未做双评一致性（κ）；容差边界 3 行待复核。
 - 撤稿≠造假；正常组不相容率高本身可能反映期刊质量问题而非个体造假。
 - 置换 p=0.080 处于边缘：更大人工核对量或可分辨"微弱判别力"与"零"，但按现有证据只能报 FAIL。
+- **F3（§3.5）的子集局限**：互补性分析只能在 154 篇人工核对论文上进行，其中同时含撤稿与未撤病例的**可用期刊层仅 3 个**（Comput Math Methods Med 64 篇、Contrast Media Mol Imaging 36 篇、Biomed Res Int 33 篇，合计 133 篇进入分层计算；Dis Markers 11 篇与 Int Wound J 10 篇只有撤稿侧、无对照，被自动剔除）。因此 RIA 在该子集的分层 AUC（0.607）低于其在完整 778 篇集上的值（0.672），两者的绝对高低不可直接比较，互补性结论以**同一子集内的配对比较**为准。GRIM 分数来自表格配对+人工核对，未覆盖无表格可解析的论文。
 
 ## 6. 结论
-**GRIM 在医学撤稿 RCT 上是高精确率（≈90%）的统计不相容探测器，但无撤稿判别力（AUC 0.567–0.577，p≥0.08，KILL=FAIL）**；其使用必须遵循原始文献限制（整数取值变量、人工复核、不作定罪依据）。自动 (mean,n) 配对不足以支撑任何大规模 GRIM 结论——本文的全量人工核对协议（含修正 n 重算）才是该方向可复现的正确打开方式。
+**GRIM 在医学撤稿 RCT 上是高精确率（≈90%）的统计不相容探测器，但无撤稿判别力（篇级池化 AUC 0.567–0.577，p≥0.08，KILL=FAIL）**；其使用必须遵循原始文献限制（整数取值变量、人工复核、不作定罪依据）。自动 (mean,n) 配对不足以支撑任何大规模 GRIM 结论——本文的全量人工核对协议（含修正 n 重算）才是该方向可复现的正确打开方式。经人工核对提纯后，GRIM 在期刊内分层下达到 0.649（与 LLM-RIA 的 0.607 相当甚至略高、两信号几乎独立 ρ=0.18），但**融合并不优于最佳单信号（ΔAUC +0.001，CI [−0.064,+0.060]，KILL=FAIL）**，且不能专门补上 RIA 的盲区（残差覆盖 62.9% < 基率 71.3%）——因此部署建议为"期刊内百分位排序 + 高先验子群"的单信号预筛，而非多信号集成。
 
 ## 7. 拟投 venue（仅标注目标，不含投稿计划/时间）
 方法/元科研主投 *Meta-Psychology*（GRIM/statcheck 方法学评估的常规阵地）；备选 *Research Synthesis Methods*、*AIMP (Advances in Methods and Practices in Psychological Science)*、*Research Integrity and Peer Review*；医学向 *Systematic Reviews*。
@@ -111,11 +126,15 @@ PubMed 年份+期刊双重匹配金标：撤稿高发期刊（Comput Math Method
 - **利益冲突/资金**：（留待作者填写）。
 
 ## 9. 参考文献
-1. Brown NJL, Heathers JAJ. The GRIM Test: A Simple Technique Detects Numerous Anomalies in the Reporting of Results in Psychology. *Soc Psychol Personal Sci*. 2017;8(4):363–369. doi:10.1177/1948550616673876.（已核实）
-2. Nuijten MB, Hartgerink CHJ, van Assen MALM, Epskamp S, Wicherts JM. The prevalence of statistical reporting errors in psychology (1985–2013). *Behav Res Methods*. 2016;48(4):1205–1226. doi:10.3758/s13428-015-0664-2.（已核实）
-3. Baker M. Stat-checking software stirs up psychology. *Nature*. 2016;540:151–152. doi:10.1038/540151a.（已核实）
-4. Anaya J. GRIMMER: A tool for detecting anomalies in published statistics. 2016.（PsyArXiv，终稿前补 DOI）
-5. Heathers JAJ et al. SPRITE… *Psychol Sci*. 2018.（终稿前补卷期 DOI）
-6. Weibel S, et al. Identifying and managing problematic trials: a Research Integrity Assessment (RIA) tool for RCTs in evidence synthesis. *Res Synth Methods*. 2023;14(3):357–369. doi:10.1002/jrsm.1599.（已核实）
-7. Wilkinson J, et al. INSPECT-SR: a tool for assessing trustworthiness of randomised controlled trials. 2025. doi:10.1101/2025.09.03.25334905.（medRxiv 预印本，已见检索记录）
-8. 本生态姊妹篇：*RIA-falsifiable-evaluation.md*（混杂控制+可证伪+多模型）、*Ensemble-Calibration-RIA.md*（集成不敌最佳单模型）。
+（下列 DOI 已于 2026-12-04 逐条经 CrossRef 解析并核对标题/期刊/卷页；GRIM 正式版页码为 8(4):363–369，注意其常见误引 DOI `10.1177/1948550616683016` 与 statcheck 误引 DOI `10.3758/s13428-015-0576-1` 均解析为**其他论文**，本文已规避。）
+
+1. Brown NJL, Heathers JAJ. The GRIM Test: A Simple Technique Detects Numerous Anomalies in the Reporting of Results in Psychology. *Soc Psychol Personal Sci*. 2017;8(4):363–369. doi:10.1177/1948550616673876.
+2. Brown NJL, Heathers JAJ. The GRIM test (preprint). *PeerJ Preprints*. 2016;4:e2064v1. doi:10.7287/peerj.preprints.2064v1.
+3. Nuijten MB, Hartgerink CHJ, van Assen MALM, Epskamp S, Wicherts JM. The prevalence of statistical reporting errors in psychology (1985–2013). *Behav Res Methods*. 2016;48(4):1205–1226. doi:10.3758/s13428-015-0664-2.
+4. Nuijten MB, Wicherts JM. Implementing Statcheck during peer review is related to a steep decline in statistical-reporting inconsistencies. *Adv Methods Pract Psychol Sci*. 2024;7. doi:10.1177/25152459241258945.
+5. Baker M. Stat-checking software stirs up psychology. *Nature*. 2016;540:151–152. doi:10.1038/540151a.
+6. Anaya J. The GRIMMER test: A method for testing the validity of reported measures of variability. *PeerJ Preprints*. 2016;4:e2400v1. doi:10.7287/peerj.preprints.2400v1.（含原作者"不用于猎巫、须人工复核"告诫）
+7. Heathers JA, Anaya J, van der Zee T, Brown NJL. Recovering data from summary statistics: Sample Parameter Reconstruction via Iterative Techniques (SPRITE). *PeerJ Preprints*. 2018;6:e26968v1. doi:10.7287/peerj.preprints.26968v1.（原文声明 GRIM/GRIMMER 在 per-cell N>100 时失效，与本文 §3.4 观察一致）
+8. Weibel S, Popp M, Reis S, Skoetz N, Garner P, Sydenham R. Identifying and managing problematic trials: a Research Integrity Assessment (RIA) tool for RCTs in evidence synthesis. *Res Synth Methods*. 2023;14(3):357–369. doi:10.1002/jrsm.1599.
+9. Wilkinson J, et al. INSPECT-SR: a tool for assessing trustworthiness of randomised controlled trials. *medRxiv*. 2025. doi:10.1101/2025.09.03.25334905.（预印本）
+10. 本生态姊妹篇（未正式发表，方法学互证）：*RIA-falsifiable-evaluation.md*（年份+期刊双重混杂控制、可证伪协议、四模型复现）；*Ensemble-Calibration-RIA.md*（集成不敌最佳单模型，含 stacking 与校准偏）。
