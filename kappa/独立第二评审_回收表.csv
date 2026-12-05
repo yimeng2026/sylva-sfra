@@ -1,0 +1,121 @@
+﻿编号,PMID,PMCID,期刊,报告均值,均值小数位,SD,候选样本量n,n的出处(列头或行标签原文),Q1_该出处是否为此均值的组样本量(是/否/不确定),Q2_均值乘n能否为整数(能/不能/不确定),备注,全文链接
+V3-001,36188104,PMC9519294,Comput Math Methods Med,1.89,2,0.68,37,Study group ( n = 37),是,能,出处含明确组例数标注；变量未明（表内未给变量名）,https://www.europepmc.org/article/MED/36188104
+V3-002,36718494,PMC10088817,Int Wound J,47.12,2,4.38,75,Control group [Deep II degree (n = 75)],是,能,"出处为亚组列头""[Deep II degree (n = 75)]""，含明确例数；变量未明",https://www.europepmc.org/article/MED/36718494
+V3-003,36213587,PMC9534668,Comput Math Methods Med,0.75,2,0.78,30,P,否,,"出处""P""为统计标签（P 值），非组例数；真组 n 未见于本表；变量未明",https://www.europepmc.org/article/MED/36213587
+V3-004,38272791,PMC10794078,Int Wound J,130.0,1,10.1,23,Observation group ( n = 23),是,能,出处含明确组例数标注；变量未明（表内未给变量名）,https://www.europepmc.org/article/MED/38272791
+V3-005,36188104,PMC9519294,Comput Math Methods Med,0.72,2,0.45,37,Study group ( n = 37),是,不能,出处含明确组例数标注；变量未明（表内未给变量名）,https://www.europepmc.org/article/MED/36188104
+V3-006,36188104,PMC9519294,Comput Math Methods Med,693.43,2,80.86,37,Study group ( n = 37),是,能,出处含明确组例数标注；变量未明（表内未给变量名）,https://www.europepmc.org/article/MED/36188104
+V3-007,35789604,PMC9250434,Dis Markers,1.61,2,0.21,32,Tongqiao Biyan Pian ( n = 32),是,不能,出处含明确组例数标注；变量未明（表内未给变量名）,https://www.europepmc.org/article/MED/35789604
+V3-008,35813410,PMC9259337,Comput Math Methods Med,0.45,2,0.02,60,Research group ( n = 60),是,能,出处含明确组例数标注；变量未明（表内未给变量名）,https://www.europepmc.org/article/MED/35813410
+V3-009,35860190,PMC9293499,Comput Math Methods Med,2.58,2,0.69,80,Observation group ( n = 80),是,能,出处含明确组例数标注；变量未明（表内未给变量名）；边界,https://www.europepmc.org/article/MED/35860190
+V3-010,35912144,PMC9337913,Comput Math Methods Med,5.11,2,0.86,39,Control group ( n = 39),是,不能,出处含明确组例数标注；变量未明（表内未给变量名）,https://www.europepmc.org/article/MED/35912144
+V3-011,36213587,PMC9534668,Comput Math Methods Med,0.23,2,0.37,30,"Post-op 1 day (g/mm 2 , x̅ ± s )",否,,"出处为时间点列头""Post-op 1 day (g/mm², x̄±s)""，非例数；单位提示连续变量；真组 n 未见于本表",https://www.europepmc.org/article/MED/36213587
+V3-012,36299678,PMC9592187,Comput Math Methods Med,2.07,2,0.51,54,Control group ( n = 54),是,能,出处含明确组例数标注；变量未明（表内未给变量名）,https://www.europepmc.org/article/MED/36299678
+V3-013,36213587,PMC9534668,Comput Math Methods Med,0.07,2,0.0,30,"Pre-op (g/mm 2 , x̅ ± s )",否,,"出处为时间点列头""Pre-op (g/mm², x̄±s)""，非例数；单位提示连续变量；真组 n 未见于本表",https://www.europepmc.org/article/MED/36213587
+V3-014,36157208,PMC9492327,Dis Markers,30.29,2,1.23,21,Study ( n = 21),是,能,出处含明确组例数标注；变量未明（表内未给变量名）；边界,https://www.europepmc.org/article/MED/36157208
+V3-015,36193496,PMC9526591,Dis Markers,0.25,2,0.08,65,Control ( n = 65),是,能,出处含明确组例数标注；变量未明（表内未给变量名）,https://www.europepmc.org/article/MED/36193496
+V3-016,36718494,PMC10088817,Int Wound J,48.03,2,3.38,77,Study group [severe (n = 77)],是,能,"出处""Study group [severe (n = 77)]""含明确亚组例数；变量未明",https://www.europepmc.org/article/MED/36718494
+V3-017,35860190,PMC9293499,Comput Math Methods Med,18.53,2,2.21,80,Observation group ( n = 80),是,能,出处含明确组例数标注；变量未明（表内未给变量名）；边界,https://www.europepmc.org/article/MED/35860190
+V3-018,35789604,PMC9250434,Dis Markers,2.62,2,0.22,32,Tongqiao Biyan Pian ( n = 32),是,能,出处含明确组例数标注；变量未明（表内未给变量名）；边界,https://www.europepmc.org/article/MED/35789604
+V3-019,36188104,PMC9519294,Comput Math Methods Med,2.42,2,0.65,36,Control group ( n = 36),是,能,出处含明确组例数标注；变量未明（表内未给变量名）,https://www.europepmc.org/article/MED/36188104
+V3-020,36051936,PMC9424036,Contrast Media Mol Imaging,121.51,2,15.369,51,No osseous metastasis ( N = 51),是,能,"出处""No osseous metastasis (N = 51)""为该亚组例数，非全表总 N；变量未明",https://www.europepmc.org/article/MED/36051936
+V3-021,35789604,PMC9250434,Dis Markers,30.39,2,1.67,32,Tongqiao Biyan Pian ( n = 32),是,不能,出处含明确组例数标注；变量未明（表内未给变量名）,https://www.europepmc.org/article/MED/35789604
+V3-022,36118833,PMC9473919,Comput Math Methods Med,20.6,1,4.0,46,Control group ( n = 46),是,能,出处含明确组例数标注；变量未明（表内未给变量名）,https://www.europepmc.org/article/MED/36118833
+V3-023,36299678,PMC9592187,Comput Math Methods Med,13.43,2,3.88,54,Control group ( n = 54),是,能,出处含明确组例数标注；变量未明（表内未给变量名）,https://www.europepmc.org/article/MED/36299678
+V3-024,38606653,PMC11009941,Int Wound J,4.27,2,1.36,170,Tailored wound‐centric intervention ( n = 170),是,能,出处为干预组列头含 n = 170；变量未明,https://www.europepmc.org/article/MED/38606653
+V3-025,36158133,PMC9492332,Comput Math Methods Med,18.5,1,13.5,64,Complete compliance ( n = 64),是,能,"出处""Complete compliance (n = 64)""为依从性分组例数；变量未明",https://www.europepmc.org/article/MED/36158133
+V3-026,40478453,PMC12144064,Dis Markers,23.83,2,3.27,76,100% FiO 2 ( n = 76),是,能,"出处""100% FiO2 (n = 76)""为吸氧浓度分组例数；变量未明",https://www.europepmc.org/article/MED/40478453
+V3-027,41967902,PMC13070664,Int Wound J,13.04,2,3.74,75,Observation group ( N = 75),是,能,"出处""Observation group (N = 75)""大写 N 仍为该组例数；变量未明",https://www.europepmc.org/article/MED/41967902
+V3-028,37082189,PMC10113045,Biomed Res Int,0.3,2,0.16,13,sEMG control group ( n = 13),是,不能,出处含明确组例数标注；变量未明（表内未给变量名）,https://www.europepmc.org/article/MED/37082189
+V3-029,36082154,PMC9448609,Biomed Res Int,48.1,2,22.15,16,Control ( N = 16),是,不能,"出处""Control (N = 16)""为该组例数；变量未明",https://www.europepmc.org/article/MED/36082154
+V3-030,36082154,PMC9448609,Biomed Res Int,9.7,1,2.9,34,Total ( N = 34),否,,"出处""Total (N = 34)""为全表/两组合计总 N，非该均值所属组例数；同文 V3-029 对照组 N = 16；变量未明",https://www.europepmc.org/article/MED/36082154
+V3-031,35845953,PMC9279063,Biomed Res Int,81.2,1,13.7,30,Group-SD ( n = 30),是,能,全文核对：Group-SD 为 sevoflurane-desflurane 组，n = 30；变量未明,https://www.europepmc.org/article/MED/35845953
+V3-032,32410922,PMC7201621,Contrast Media Mol Imaging,27.9,1,5.0,112,Group BW ( n = 112),是,能,"全文核对：Group BW 为按体重分组，表格列头""Group BW (n = 112)""；变量未明",https://www.europepmc.org/article/MED/32410922
+V3-033,40159458,PMC11955250,Int Wound J,6.92,2,2.66,10,Interventional group A,是,不能,全文核对：三组各 n = 10，Interventional group A 列头标注 n = 10；变量未明,https://www.europepmc.org/article/MED/40159458
+V3-034,40159458,PMC11955250,Int Wound J,46.38,2,20.84,10,Interventional group A,是,不能,全文核对：三组各 n = 10，Interventional group A 列头标注 n = 10；变量未明,https://www.europepmc.org/article/MED/40159458
+V3-035,35757477,PMC9225856,Biomed Res Int,1.65,2,0.93,17,Saline group ( n = 17),是,能,出处含明确组例数标注；变量未明（表内未给变量名）,https://www.europepmc.org/article/MED/35757477
+V3-036,41715039,PMC12922225,Dis Markers,0.95,2,0.34,40,IIV ( n = 40),是,能,"出处含""IIV (n = 40)""例数标注，按组样本量处理；缩写含义未核；变量未明",https://www.europepmc.org/article/MED/41715039
+V3-037,36817862,PMC9937758,Biomed Res Int,19.55,2,1.64,50,Control group ( n = 50),是,不能,出处含明确组例数标注；变量未明（表内未给变量名）,https://www.europepmc.org/article/MED/36817862
+V3-038,35425838,PMC9005304,Biomed Res Int,1.39,2,0.12,20,Experimental group ( n = 20),是,不能,出处含明确组例数标注；变量未明（表内未给变量名）,https://www.europepmc.org/article/MED/35425838
+V3-039,35198631,PMC8858717,Biomed Res Int,7.43,2,1.25,90,Treatment group ( n = 90),是,能,出处含明确组例数标注；变量未明（表内未给变量名）,https://www.europepmc.org/article/MED/35198631
+V3-040,35757477,PMC9225856,Biomed Res Int,1.17,2,0.1,20,Phentolamine+lidocaine group ( n = 20),是,不能,出处含明确组例数标注；变量未明（表内未给变量名）,https://www.europepmc.org/article/MED/35757477
+V3-041,35341011,PMC8947899,Comput Math Methods Med,1.48,2,0.77,25,Observation group ( n = 25),是,能,出处含明确组例数标注；变量未明（表内未给变量名）,https://www.europepmc.org/article/MED/35341011
+V3-042,37082189,PMC10113045,Biomed Res Int,31.95,2,17.45,18,Experimental group ( n = 18),是,不能,出处含明确组例数标注；变量未明（表内未给变量名）；边界,https://www.europepmc.org/article/MED/37082189
+V3-043,37082189,PMC10113045,Biomed Res Int,20.17,2,7.51,16,Control group ( n = 16),是,不能,出处含明确组例数标注；变量未明（表内未给变量名）,https://www.europepmc.org/article/MED/37082189
+V3-044,36647546,PMC9840547,Biomed Res Int,232.78,2,60.76,25,RIPC group ( n = 25),是,不能,出处含明确组例数标注；变量未明（表内未给变量名）,https://www.europepmc.org/article/MED/36647546
+V3-045,37082189,PMC10113045,Biomed Res Int,19.0,2,6.29,17,Experimental group ( n = 17),是,能,出处含明确组例数标注；变量未明（表内未给变量名）,https://www.europepmc.org/article/MED/37082189
+V3-046,35669367,PMC9166957,Comput Math Methods Med,4.521,3,0.272,52,Observation group ( n = 52),是,不能,出处含明确组例数标注；变量未明（表内未给变量名）,https://www.europepmc.org/article/MED/35669367
+V3-047,35909493,PMC9328978,Biomed Res Int,0.2,2,1.08,17,CG ( n = 17),是,不能,出处含明确组例数标注；变量未明（表内未给变量名）,https://www.europepmc.org/article/MED/35909493
+V3-048,35414801,PMC8977294,Contrast Media Mol Imaging,37.89,2,4.29,60,H2H group ( n = 60),是,不能,出处含明确组例数标注；变量未明（表内未给变量名）,https://www.europepmc.org/article/MED/35414801
+V3-049,37082189,PMC10113045,Biomed Res Int,23.25,2,9.05,16,Control group ( n = 16),是,能,出处含明确组例数标注；变量未明（表内未给变量名）,https://www.europepmc.org/article/MED/37082189
+V3-050,37574848,PMC10681464,Int Wound J,31.21,2,4.97,49,Study group ( n = 49),是,不能,出处含明确组例数标注；变量未明（表内未给变量名）,https://www.europepmc.org/article/MED/37574848
+V3-051,36226241,PMC9550492,Comput Math Methods Med,8.25,2,2.02,63,Benefit,否,,全文核对：Benefit 为健康信念量表维度（变量名），两组各 n = 63；整数（量表维度评分）,https://www.europepmc.org/article/MED/36226241
+V3-052,36247849,PMC9534652,Contrast Media Mol Imaging,61.47,2,10.29,61,KPS score,否,,"出处""KPS score""为变量名（KPS 评分），其后数字非组例数；整数（KPS 评分）；真组 n 需核对全文分组列头",https://www.europepmc.org/article/MED/36247849
+V3-053,38468432,PMC10928246,Int Wound J,54.69,2,6.81,20,AN,否,,全文核对：AN = after nursing（时间点/变量名）；真组 n：OG/CG 各 20；整数型量表评分,https://www.europepmc.org/article/MED/38468432
+V3-054,36247849,PMC9534652,Contrast Media Mol Imaging,23.15,2,3.61,61,NTx (nmol/L),否,,"出处""NTx (nmol/L)""为变量名；连续变量（骨代谢生化指标）；真组 n 需核对全文",https://www.europepmc.org/article/MED/36247849
+V3-055,36158118,PMC9507657,Comput Math Methods Med,5.84,2,1.21,50,After intubation 24 h,否,,"出处""After intubation 24 h""为时间点，非例数；变量未明；真组 n 未见于本表",https://www.europepmc.org/article/MED/36158118
+V3-056,35912151,PMC9337927,Comput Math Methods Med,105.38,2,19.03,92,GRACE score,否,,"出处""GRACE score""为变量名；整数（GRACE 评分）；真组 n 需核对全文",https://www.europepmc.org/article/MED/35912151
+V3-057,36035303,PMC9410929,Comput Math Methods Med,67.73,2,5.48,51,Before nursing (points),否,,"出处""Before nursing (points)""为时间点 + 评分单位；整数（评分）；真组 n 未见于本表",https://www.europepmc.org/article/MED/36035303
+V3-058,35694708,PMC9177298,Contrast Media Mol Imaging,7.12,2,1.69,78,Before treatment,否,,"出处""Before treatment""为时间点，非例数；变量未明；真组 n 未见于本表",https://www.europepmc.org/article/MED/35694708
+V3-059,35919499,PMC9293535,Contrast Media Mol Imaging,9.21,2,0.62,50,Bacillus lactis (Ig CF/g),否,,"出处""Bacillus lactis (Ig CF/g)""为变量名；连续变量（微生物定量）；真组 n 未见于本表",https://www.europepmc.org/article/MED/35919499
+V3-060,35770127,PMC9236781,Comput Math Methods Med,59.54,2,13.19,39,Time to answer alarm(s),否,,"出处""Time to answer alarm(s)""为变量名；连续变量（时间）；真组 n 未见于本表",https://www.europepmc.org/article/MED/35770127
+V3-061,36226241,PMC9550492,Comput Math Methods Med,8.16,2,2.09,63,Benefit,否,,全文核对：Benefit 为健康信念量表维度（变量名），两组各 n = 63；整数（量表维度评分）,https://www.europepmc.org/article/MED/36226241
+V3-062,35655483,PMC9152411,Biomed Res Int,34.22,2,4.12,52,Depression,否,,"出处""Depression""为量表维度（变量名）；整数（量表评分）；真组 n 未见于本表",https://www.europepmc.org/article/MED/35655483
+V3-063,36082065,PMC9427318,Contrast Media Mol Imaging,35.33,2,2.01,49,After therapy,否,,"出处""After therapy""为时间点，非例数；变量未明；真组 n 未见于本表",https://www.europepmc.org/article/MED/36082065
+V3-064,35655483,PMC9152411,Biomed Res Int,32.41,2,3.06,52,Observation group (52),是,不能,"出处""Observation group (52)""含组例数；变量未明",https://www.europepmc.org/article/MED/35655483
+V3-065,36247849,PMC9534652,Contrast Media Mol Imaging,60.09,2,11.05,61,KPS score,否,,"出处""KPS score""为变量名；整数（KPS 评分）；真组 n 需核对全文",https://www.europepmc.org/article/MED/36247849
+V3-066,38572781,PMC10993332,Int Wound J,57.13,2,6.04,30,BN,否,,全文核对：BN = before nursing（时间点/变量名）；真组 n：Experimental/Control 各 30；变量未明,https://www.europepmc.org/article/MED/38572781
+V3-067,35912158,PMC9337933,Comput Math Methods Med,58.38,2,6.48,29,Before intervention,否,,"出处""Before intervention""为时间点，非例数；变量未明；真组 n 未见于本表",https://www.europepmc.org/article/MED/35912158
+V3-068,36035303,PMC9410929,Comput Math Methods Med,118.19,2,7.25,51,After 1 week of nursing,否,,"出处""After 1 week of nursing""为时间点，非例数；变量未明；真组 n 未见于本表",https://www.europepmc.org/article/MED/36035303
+V3-069,36158127,PMC9499753,Comput Math Methods Med,36.63,2,8.32,40,Average age (years),否,,"出处""Average age (years)""为变量名；整数（年龄）；真组 n 未见于本表；边界",https://www.europepmc.org/article/MED/36158127
+V3-070,35607441,PMC9124088,Dis Markers,136.62,2,9.97,87,After nursing,否,,"出处""After nursing""为时间点，非例数；变量未明；真组 n 未见于本表",https://www.europepmc.org/article/MED/35607441
+V3-071,36132088,PMC9484896,Biomed Res Int,40.86,2,0.72,42,Time,否,,"全文核对：Time 为""时间主效应""P 值列头；真组 n：Control 45 / Intervention 42（42 为干预组例数，非该列头含义）",https://www.europepmc.org/article/MED/36132088
+V3-072,36262979,PMC9553477,Contrast Media Mol Imaging,53.66,2,5.5,52,SDS,否,,"出处""SDS""为变量名（自评抑郁量表）；整数（量表评分）；真组 n 未见于本表",https://www.europepmc.org/article/MED/36262979
+V3-073,36262979,PMC9553477,Contrast Media Mol Imaging,6.52,2,1.72,52,Living ability,否,,"出处""Living ability""为变量名（量表维度）；整数（量表评分）；真组 n 未见于本表",https://www.europepmc.org/article/MED/36262979
+V3-074,36132088,PMC9484896,Biomed Res Int,31.04,2,0.67,42,Time,否,,"全文核对：Time 为""时间主效应""P 值列头；真组 n：Control 45 / Intervention 42",https://www.europepmc.org/article/MED/36132088
+V3-075,36262979,PMC9553477,Contrast Media Mol Imaging,6.12,2,1.37,52,Care and interest,否,,"出处""Care and interest""为变量名（量表维度）；整数（量表评分）；真组 n 未见于本表；边界",https://www.europepmc.org/article/MED/36262979
+V3-076,35685661,PMC9170458,Contrast Media Mol Imaging,42.35,2,10.24,34,IL-6,否,,"出处""IL-6""为变量名；连续变量（细胞因子）；真组 n 未见于本表",https://www.europepmc.org/article/MED/35685661
+V3-077,35685661,PMC9170458,Contrast Media Mol Imaging,0.33,2,0.09,34,After treatment,否,,"出处""After treatment""为时间点，非例数；变量未明；真组 n 未见于本表",https://www.europepmc.org/article/MED/35685661
+V3-078,36132088,PMC9484896,Biomed Res Int,742.35,2,92.64,42,a p,否,,"全文核对：""a p""为 P 值脚注标记（统计标签）；真组 n：Control 45 / Intervention 42",https://www.europepmc.org/article/MED/36132088
+V3-079,41734913,PMC12932018,Int Wound J,41.2,1,22.1,58,Control group,否,,"全文核对：Control group 实为 n = 40；58 为""无糖尿病""亚组例数，非该组样本量",https://www.europepmc.org/article/MED/41734913
+V3-080,35280707,PMC8896927,Contrast Media Mol Imaging,73.55,2,4.55,68,Diastolic blood pressure (mmHg),否,,"出处""Diastolic blood pressure (mmHg)""为变量名；连续变量（血压）；真组 n 未见于本表",https://www.europepmc.org/article/MED/35280707
+V3-081,35280707,PMC8896927,Contrast Media Mol Imaging,18.25,2,1.27,68,Respiratory rate (f/min −1 ),否,,"出处""Respiratory rate (f/min⁻¹)""为变量名；整数（计数）；真组 n 未见于本表",https://www.europepmc.org/article/MED/35280707
+V3-082,34976108,PMC8716213,Comput Math Methods Med,7.46,2,1.02,75,TG,否,,"出处""TG""为变量名；连续变量（血脂）；真组 n 未见于本表",https://www.europepmc.org/article/MED/34976108
+V3-083,36647546,PMC9840547,Biomed Res Int,104.72,2,8.04,25,T3,否,,"出处""T3""为时间点/指标缩写，非例数；变量未明；真组 n 未见于本表",https://www.europepmc.org/article/MED/36647546
+V3-084,41734913,PMC12932018,Int Wound J,41.7,1,21.5,80,Control group,否,,全文核对：Control group 实为 n = 40；80 疑为两组合计/合并例数，非该组样本量,https://www.europepmc.org/article/MED/41734913
+V3-085,41734913,PMC12932018,Int Wound J,63.8,1,20.9,35,HBO group,否,,全文核对：HBO group 实为 n = 40；候选 35 与该组例数不符，出处亦未标注例数,https://www.europepmc.org/article/MED/41734913
+V3-086,36132088,PMC9484896,Biomed Res Int,1.21,2,0.28,42,Group,否,,"全文核对：""Group""为""分组主效应""P 值列头；真组 n：Control 45 / Intervention 42",https://www.europepmc.org/article/MED/36132088
+V3-087,35685661,PMC9170458,Contrast Media Mol Imaging,26.54,2,7.01,34,After treatment,否,,"出处""After treatment""为时间点，非例数；变量未明；真组 n 未见于本表",https://www.europepmc.org/article/MED/35685661
+V3-088,34976108,PMC8716213,Comput Math Methods Med,2.04,2,0.89,75,Observation group ( n = 75),是,能,"出处""Observation group ( n = 75)""含明确例数；变量未明",https://www.europepmc.org/article/MED/34976108
+V3-089,35685654,PMC9167137,Contrast Media Mol Imaging,23.34,2,2.41,30,BMI (kg/m 2 ),否,,"出处""BMI (kg/m²)""为变量名；连续变量（BMI，GRIM 原理不适用）；真组 n 未见于本表",https://www.europepmc.org/article/MED/35685654
+V3-090,35909493,PMC9328978,Biomed Res Int,1.6,2,0.51,15,T1,否,,"出处""T1""为时间点，非例数；变量未明；真组 n 未见于本表",https://www.europepmc.org/article/MED/35909493
+V3-091,35924272,PMC9343183,Biomed Res Int,1.98,2,0.74,200,Sleeping drug,否,,"出处""Sleeping drug""为变量/分类标签，非例数；变量未明；真组 n 未见于本表",https://www.europepmc.org/article/MED/35924272
+V3-092,35941979,PMC9356888,Biomed Res Int,83.7,1,11.5,8,Indicators,否,,"全文核对：""Indicators""为 SEBT 九个方向的表头；真组 n：Traditional 8 / Experimental 7 / 合计 15；边界",https://www.europepmc.org/article/MED/35941979
+V3-093,35941979,PMC9356888,Biomed Res Int,89.3,1,6.8,8,Traditional training group,是,能,"全文核对：表 10/11/12 行标签为""Traditional training group (N = 8)""；变量未明；边界",https://www.europepmc.org/article/MED/35941979
+V3-094,36051926,PMC9410831,Contrast Media Mol Imaging,1.71,2,0.32,50,DAO (U/ml),否,,"出处""DAO (U/ml)""为变量名；连续变量（生化指标）；真组 n 未见于本表",https://www.europepmc.org/article/MED/36051926
+V3-095,35036429,PMC8754617,Biomed Res Int,172.5,2,2.78,36,SBP,否,,"出处""SBP""为变量名；连续变量（血压）；真组 n 未见于本表",https://www.europepmc.org/article/MED/35036429
+V3-096,35941979,PMC9356888,Biomed Res Int,90.3,1,8.7,8,Indicators,否,,"全文核对：""Indicators""为 SEBT 方向表头；真组 n：Traditional 8 / Experimental 7 / 合计 15；边界",https://www.europepmc.org/article/MED/35941979
+V3-097,35036429,PMC8754617,Biomed Res Int,133.75,2,9.77,36,DBP,否,,"出处""DBP""为变量名；连续变量（血压）；真组 n 未见于本表",https://www.europepmc.org/article/MED/35036429
+V3-098,35941979,PMC9356888,Biomed Res Int,90.3,1,9.4,15,Indicators,否,,"全文核对：""Indicators""为表头；15 为两组总 N，非组样本量",https://www.europepmc.org/article/MED/35941979
+V3-099,35036429,PMC8754617,Biomed Res Int,137.08,2,14.45,36,DBP,否,,"出处""DBP""为变量名；连续变量（血压）；真组 n 未见于本表",https://www.europepmc.org/article/MED/35036429
+V3-100,36051926,PMC9410831,Contrast Media Mol Imaging,1.82,2,0.32,50,D-Lactate (ng/ml),否,,"出处""D-Lactate (ng/ml)""为变量名；连续变量（生化指标）；真组 n 未见于本表",https://www.europepmc.org/article/MED/36051926
+V3-101,35685671,PMC9167092,Contrast Media Mol Imaging,23.5,2,3.42,50,After treatment,否,,"出处""After treatment""为时间点，非例数；变量未明；真组 n 未见于本表",https://www.europepmc.org/article/MED/35685671
+V3-102,35941979,PMC9356888,Biomed Res Int,66.2,1,10.4,7,Indicators,否,,"全文核对：""Indicators""为表头；7 为 Experimental group 例数，出处并非例数标注",https://www.europepmc.org/article/MED/35941979
+V3-103,35036429,PMC8754617,Biomed Res Int,170.08,2,4.31,36,SBP,否,,"出处""SBP""为变量名；连续变量（血压）；真组 n 未见于本表",https://www.europepmc.org/article/MED/35036429
+V3-104,36072634,PMC9398816,Contrast Media Mol Imaging,1.7,2,0.41,46,miR-34mRNA,否,,"出处""miR-34mRNA""为变量名；连续变量（基因表达量）；真组 n 未见于本表",https://www.europepmc.org/article/MED/36072634
+V3-105,36072634,PMC9398816,Contrast Media Mol Imaging,10.51,2,1.44,46,Time point,否,,"出处""Time point""为时间点列表头，非例数；变量未明；真组 n 未见于本表",https://www.europepmc.org/article/MED/36072634
+V3-106,36105938,PMC9467732,Biomed Res Int,29.65,2,6.36,123,Pretest M ± SD,否,,"出处""Pretest M ± SD""为统计格式表头，非例数；变量未明；真组 n 未见于本表",https://www.europepmc.org/article/MED/36105938
+V3-107,42319445,PMC13282357,Dis Markers,77.1,1,6.2,9,Mean ± SD,否,,"出处""Mean ± SD""为统计格式表头，非例数；变量未明；真组 n 未见于本表",https://www.europepmc.org/article/MED/42319445
+V3-108,35136417,PMC8818402,Comput Math Methods Med,9.8,1,2.6,40,Group A,否,,全文核对：Group A（治疗组）实为 20 例；40 为两组合计总 N,https://www.europepmc.org/article/MED/35136417
+V3-109,42514445,PMC13414537,Dis Markers,2.07,2,0.2,12,Post-WB,否,,"出处""Post-WB""为时间点/条件标签，非例数；变量未明；真组 n 未见于本表",https://www.europepmc.org/article/MED/42514445
+V3-110,42514445,PMC13414537,Dis Markers,1.9,1,0.2,12,Post-PL,否,,"出处""Post-PL""为时间点/条件标签，非例数；变量未明；真组 n 未见于本表",https://www.europepmc.org/article/MED/42514445
+V3-111,36105938,PMC9467732,Biomed Res Int,3.23,2,1.04,123,Posttest M ± SD,否,,"出处""Posttest M ± SD""为统计格式表头，非例数；变量未明；真组 n 未见于本表",https://www.europepmc.org/article/MED/36105938
+V3-112,36105938,PMC9467732,Biomed Res Int,21.2,2,7.65,123,Posttest M ± SD,否,,"出处""Posttest M ± SD""为统计格式表头，非例数；变量未明；真组 n 未见于本表",https://www.europepmc.org/article/MED/36105938
+V3-113,42514445,PMC13414537,Dis Markers,14.1,1,3.8,12,Pre-PL,否,,"出处""Pre-PL""为时间点/条件标签，非例数；变量未明；真组 n 未见于本表",https://www.europepmc.org/article/MED/42514445
+V3-114,35655728,PMC9132641,Contrast Media Mol Imaging,111.82,2,16.29,50,Blood sugar (mmol/L),否,,"出处""Blood sugar (mmol/L)""为变量名；连续变量（血糖，GRIM 原理不适用）；真组 n 未见于本表",https://www.europepmc.org/article/MED/35655728
+V3-115,35136417,PMC8818402,Comput Math Methods Med,49.8,1,6.5,20,Group B,是,能,全文核对：Group B（对照组）20 例，均值 49.8±6.5 出自该组；变量未明,https://www.europepmc.org/article/MED/35136417
+V3-116,42514445,PMC13414537,Dis Markers,13.5,1,1.1,12,Post-PL,否,,"出处""Post-PL""为时间点/条件标签，非例数；变量未明；真组 n 未见于本表",https://www.europepmc.org/article/MED/42514445
+V3-117,35685657,PMC9170518,Contrast Media Mol Imaging,5.94,2,5.0,50,RF,否,,"出处""RF""为变量名/缩写（含义未核）；倾向连续变量；真组 n 未见于本表",https://www.europepmc.org/article/MED/35685657
+V3-118,36105938,PMC9467732,Biomed Res Int,39.9,2,10.1,123,Pretest M ± SD,否,,"出处""Pretest M ± SD""为统计格式表头，非例数；变量未明；真组 n 未见于本表",https://www.europepmc.org/article/MED/36105938
+V3-119,42514445,PMC13414537,Dis Markers,62.1,1,8.8,20,Value,否,,"出处""Value""为通用数值列头，非例数；变量未明；真组 n 未见于本表",https://www.europepmc.org/article/MED/42514445
+V3-120,36105938,PMC9467732,Biomed Res Int,4.05,2,0.75,123,Posttest M ± SD,否,,"出处""Posttest M ± SD""为统计格式表头，非例数；变量未明；真组 n 未见于本表",https://www.europepmc.org/article/MED/36105938

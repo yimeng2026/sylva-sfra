@@ -1,0 +1,29 @@
+[
+ {
+  "src": "column_header",
+  "n": 50,
+  "A_yes": 45,
+  "B_yes": 46,
+  "both_yes": 44,
+  "kappa": 0.634,
+  "agree": 0.94
+ },
+ {
+  "src": "row_label",
+  "n": 40,
+  "A_yes": 2,
+  "B_yes": 2,
+  "both_yes": 2,
+  "kappa": 1.0,
+  "agree": 1.0
+ },
+ {
+  "src": "caption_unique",
+  "n": 30,
+  "A_yes": 0,
+  "B_yes": 2,
+  "both_yes": 0,
+  "kappa": 0.0,
+  "agree": 0.933
+ }
+]

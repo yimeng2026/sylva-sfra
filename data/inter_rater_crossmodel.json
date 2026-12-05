@@ -1,0 +1,48 @@
+{
+ "reviewers": {
+  "A": "QwenWork (authoritative batch-3)",
+  "B": "Tencent Yuanbao (new session, different base model)"
+ },
+ "n_aligned": 120,
+ "kappa_3class": {
+  "kappa": 0.2631,
+  "po": 0.3833,
+  "pe": 0.1632,
+  "ci95": [
+   0.2151,
+   0.3077
+  ]
+ },
+ "kappa_reliable_vs_unreliable": {
+  "kappa": 0.9135,
+  "po": 0.9583,
+  "ci95": [
+   0.8266,
+   0.9828
+  ]
+ },
+ "confusion_3x3": {
+  "不确定|否": 69,
+  "不确定|是": 4,
+  "是|否": 1,
+  "是|是": 46
+ },
+ "A_yes_rate_by_source": {
+  "?": {
+   "total": 120,
+   "是": 47,
+   "率": 0.392
+  }
+ },
+ "B_yes_rate_by_source": {
+  "?": {
+   "total": 120,
+   "是": 50,
+   "率": 0.417
+  }
+ },
+ "both_say_yes": 46,
+ "A_only_yes": 1,
+ "B_only_yes": 4,
+ "interpretation": "cross-model 3-class kappa=0.263 (fair); reliable/unreliable kappa=0.914 (substantial); both-yes core=46, disagreement mostly QwenWork='不确定' vs Yuanbao='否'"
+}
