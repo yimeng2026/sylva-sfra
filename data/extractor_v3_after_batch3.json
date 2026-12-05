@@ -1,0 +1,16 @@
+{
+ "v3_cells": 2695,
+ "v3_scorable_papers": 149,
+ "coverage": 0.1091,
+ "source_reliability_from_batch3": {
+  "column_header": 0.94,
+  "row_label": 0.05,
+  "caption_unique": 0.0
+ },
+ "auc": 0.5476,
+ "perm_p": 0.1862,
+ "kill": "FAIL",
+ "pairs": 1082,
+ "mean_prob": 0.3131,
+ "mean_clean": 0.2411
+}

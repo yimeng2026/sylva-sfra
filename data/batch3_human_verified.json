@@ -1,0 +1,30 @@
+{
+ "rows": 120,
+ "overall_rate": 0.4083,
+ "by_source": {
+  "column_header": {
+   "total": 50,
+   "yes": 47,
+   "no": 3,
+   "unc": 0,
+   "rate": 0.94
+  },
+  "row_label": {
+   "total": 40,
+   "yes": 2,
+   "no": 33,
+   "unc": 5,
+   "rate": 0.05
+  },
+  "caption_unique": {
+   "total": 30,
+   "yes": 0,
+   "no": 28,
+   "unc": 2,
+   "rate": 0.0
+  }
+ },
+ "falsifies_earlier_100pct": true,
+ "reviewer_note": "same model as batches 1-2, prior results in context -> intra-rater, not independent second rater",
+ "key_failure_mode": "row_label/caption put a variable name / time point / stat label where a group size was assumed"
+}
