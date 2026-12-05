@@ -1,0 +1,26 @@
+{
+ "GRIMMER": {
+  "auc": 0.4907,
+  "perm_p": 0.5644,
+  "comparable_pairs": 375
+ },
+ "GRIM": {
+  "auc": 0.4933,
+  "perm_p": 0.5316,
+  "comparable_pairs": 375
+ },
+ "KILL": "FAIL",
+ "applicability": {
+  "kept_rows": 816,
+  "informative_rows": 200,
+  "vacuous_rows": 616,
+  "informative_share": 0.2451
+ },
+ "incremental_vs_grim": {
+  "grimmer_only_flags": 13,
+  "both_flags": 164
+ },
+ "excluded": {
+  "mis_paired_n": 61
+ }
+}
