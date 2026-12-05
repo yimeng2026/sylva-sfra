@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>GRIM 速算工具（双评辅助）</title>
+<style>
+:root{--bg:#0f1117;--card:#171a23;--fg:#e6e9ef;--mut:#9aa3b2;--ok:#3fb950;--no:#f85149;--wa:#d29922;--bd:#2a2f3a}
+*{box-sizing:border-box}body{margin:0;padding:24px;background:var(--bg);color:var(--fg);
+font:14px/1.6 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+h1{font-size:19px;margin:0 0 4px}h2{font-size:15px;margin:26px 0 10px;color:var(--mut)}
+p.sub{color:var(--mut);margin:0 0 20px;font-size:13px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:18px;margin-bottom:18px}
+label{display:block;font-size:12px;color:var(--mut);margin:0 0 5px}
+input,textarea{background:#0d1117;color:var(--fg);border:1px solid var(--bd);border-radius:6px;
+padding:9px 11px;font:14px/1.5 "Consolas",monospace;width:100%}
+.row{display:flex;gap:12px;flex-wrap:wrap}.row>div{flex:1;min-width:130px}
+button{background:#238636;color:#fff;border:0;border-radius:6px;padding:10px 18px;font-size:14px;cursor:pointer;margin-top:12px}
+button:hover{background:#2ea043}
+.res{margin-top:14px;padding:14px;border-radius:8px;font-family:"Consolas",monospace;font-size:14px;white-space:pre-wrap}
+.ok{background:rgba(63,185,80,.12);border:1px solid var(--ok)}
+.no{background:rgba(248,81,73,.12);border:1px solid var(--no)}
+.wa{background:rgba(210,153,34,.12);border:1px solid var(--wa)}
+table{border-collapse:collapse;width:100%;margin-top:12px;font-size:13px}
+th,td{border:1px solid var(--bd);padding:6px 9px;text-align:left}th{background:#0d1117;color:var(--mut);font-weight:600}
+.tag-no{color:var(--no);font-weight:700}.tag-ok{color:var(--ok);font-weight:700}
+.note{font-size:12px;color:var(--mut);margin-top:10px;line-height:1.7}
+code{background:#0d1117;padding:1px 5px;border-radius:4px}
+</style></head><body>
+
+<h1>GRIM 速算工具（双评辅助）</h1>
+<p class="sub">离线单文件 · 用于回答 <b>Q2</b>：报告均值 × 样本量 是否可能来自整数数据。<b>Q1（n 是否为该组样本量）必须由你阅读表格自行判断，本工具不能替代。</b></p>
+
+<div class="card">
+  <h2 style="margin-top:0">单条判定</h2>
+  <div class="row">
+    <div><label>报告均值 M</label><input id="m" placeholder="如 10.19" value="10.19"></div>
+    <div><label>M 的小数位数 d</label><input id="d" type="number" min="0" max="6" value="2"></div>
+    <div><label>样本量 n</label><input id="n" type="number" min="1" value="50"></div>
+  </div>
+  <button onclick="one()">判定</button>
+  <div id="r1"></div>
+  <div class="note">原理：若原始数据是整数（评分、计数、年龄等），其总和 <code>Σx</code> 必为整数，
+  因此 <code>M×n</code> 必须落入 <code>[n(M−e), n(M+e)]</code>（<code>e=0.5×10⁻ᵈ</code>，即舍入还原区间）内的某个整数。
+  区间内<b>不存在</b>整数 ⇒ 该均值不可能来自整数数据（GRIM 不相容）。</div>
+</div>
+
+<div class="card">
+  <h2 style="margin-top:0">批量判定（推荐：整列粘贴）</h2>
+  <label>每行四列，用逗号或制表符分隔：<code>编号, 均值, 小数位, n</code></label>
+  <textarea id="bulk" rows="9" placeholder="R001, 10.19, 2, 50&#10;R002, 46.92, 2, 150&#10;R003, 0.85, 2, 30"></textarea>
+  <button onclick="bulk()">批量计算</button>
+  <div id="r2"></div>
+  <div class="note">可直接从待勾表复制前三列 + 候选n。若你的表格已把均值与 n 填好，本工具只替你完成算术，避免心算误差。</div>
+</div>
+
+<div class="card">
+  <h2 style="margin-top:0">判定口径（与第一评完全一致）</h2>
+  <div class="note">
+  <b>Q1「该 n 是否为此均值的组样本量」——是 / 否 / 不确定</b><br>
+  · “是”：表格列头/行标签明确显示该 n 就是这个均值所属组（或该列/该行）的观察例数。<br>
+  · “否”：该 n 实际是<b>全表总 N</b>、<b>男/女例数</b>、<b>另一变量的计数列</b>、<b>时间点或日期数字</b>（如“第6天”被当成 n=6）、或<b>随访例数</b>而非基线组 n。<br>
+  · 判断依据是表格的列头与行标签，不是数值大小是否“看着合理”。<br><br>
+  <b>Q2「均值×n 能否为整数」——能 / 不能 / 不确定</b><br>
+  · 仅当 Q1=是 时填 Q2（Q1=否 时请留空）。<br>
+  · 用上方工具计算；结果“区间内无整数”即填“不能”。<br><br>
+  <b>注意</b>：均值/SD 对应的变量若是<b>连续量</b>（体重、BMI、生化指标等，可含小数），GRIM 在原理上不适用，请在备注写“连续变量”。</div>
+</div>
+
+<script>
+function grim(M,d,n){
+  const e=0.5*Math.pow(10,-d);
+  const lo=n*(M-e), hi=n*(M+e);
+  const a=Math.ceil(lo-1e-9), b=Math.floor(hi+1e-9);
+  return {e,e_lo:lo,e_hi:hi,exists:a<=b,a,b};
+}
+function fmt(x,p){return Number(x.toFixed(p));}
+function one(){
+  const M=parseFloat(document.getElementById('m').value);
+  const d=parseInt(document.getElementById('d').value,10);
+  const n=parseInt(document.getElementById('n').value,10);
+  const box=document.getElementById('r1');
+  if(isNaN(M)||isNaN(d)||isNaN(n)||n<1){box.innerHTML='<div class="res wa">请输入有效的均值、小数位数与正整数 n。</div>';return;}
+  const r=grim(M,d,n);
+  const exact=M*n;
+  box.innerHTML='<div class="res '+(r.exists?'ok':'no')+'">'+
+    'M×n 精确值 = '+fmt(exact,6)+'\n'+
+    '舍入容差 e = 0.5×10^-'+d+' = '+r.e+'\n'+
+    'Σx 的还原区间 = [ '+fmt(r.e_lo,4)+' , '+fmt(r.e_hi,4)+' ]\n'+
+    '该区间内的整数候选 = '+(r.exists?('存在（如 '+r.a+(r.a!==r.b?' ~ '+r.b:'')+'）'):'不存在')+
+    '\n\n结论：'+(r.exists?'GRIM 相容 —— 该均值<b>可能</b>来自整数数据':'GRIM <b>不相容</b> —— 该均值<b>不可能</b>来自整数数据（若 Q1=是）')+'</div>';
+}
+function bulk(){
+  const txt=document.getElementById('bulk').value.trim();
+  const box=document.getElementById('r2');
+  if(!txt){box.innerHTML='<div class="res wa">请粘贴数据行。</div>';return;}
+  const lines=txt.split(/\r?\n/).filter(x=>x.trim());
+  let ok=0,no=0,bad=0;let h='<table><tr><th>编号</th><th>均值</th><th>d</th><th>n</th><th>Σx 区间</th><th>结论</th></tr>';
+  lines.forEach(function(L){
+    const p=L.split(/[,\t]/).map(s=>s.trim());
+    const id=p[0]||'', M=parseFloat(p[1]), d=parseInt(p[2],10), n=parseInt(p[3],10);
+    if(isNaN(M)||isNaN(d)||isNaN(n)){bad++;h+='<tr><td colspan="6">'+id+' — 该行解析失败，请检查分隔符</td></tr>';return;}
+    const r=grim(M,d,n);
+    if(r.exists)ok++;else no++;
+    h+='<tr><td>'+id+'</td><td>'+M+'</td><td>'+d+'</td><td>'+n+'</td><td>'+fmt(r.e_lo,3)+' ~ '+fmt(r.e_hi,3)+
+       '</td><td>'+(r.exists?'<span class="tag-ok">相容</span>':'<span class="tag-no">不相容</span>')+'</td></tr>';
+  });
+  h+='</table><div class="note">汇总：相容 '+ok+' · <b>不相容 '+no+'</b> · 解析失败 '+bad+'</div>';
+  box.innerHTML=h;
+}
+one();
+</script></body></html>

@@ -1,0 +1,65 @@
+{
+ "filled_Q1": 120,
+ "missing": 0,
+ "comparable_rows": 90,
+ "agreement_rate": 0.9667,
+ "kappa_3class": {
+  "kappa": 0.9333,
+  "ci95": [
+   0.8449,
+   1.0
+  ]
+ },
+ "kappa_2class": {
+  "n": 90,
+  "kappa": 0.9333,
+  "ci95": [
+   0.8449,
+   1.0
+  ],
+  "confusion": {
+   "r1_no__r2_no": 45,
+   "r1_yes__r2_no": 3,
+   "r1_yes__r2_yes": 42
+  }
+ },
+ "prereg_verdict": "SUPPORTED",
+ "weighted_precision": {
+  "alpha_rater2_no_within_A": 0.0667,
+  "alpha_wilson95": [
+   0.0229,
+   0.1786
+  ],
+  "beta_rater2_yes_within_B": 0.0,
+  "beta_wilson95": [
+   0.0,
+   0.0787
+  ],
+  "precision_rater1": 0.9,
+  "precision_rater2_weighted": 0.8402,
+  "precision_rater2_ci95": [
+   0.7801,
+   0.9002
+  ],
+  "note": "B 层总体仅 61 行、抽样 45 行(73.8%)，回推对该层外推敏感，须并列报告原始层比例"
+ },
+ "blinding_check": {
+  "per_group": {
+   "撤稿": {
+    "rater1_no_rate": 0.462,
+    "rater2_no_rate": 0.519,
+    "n_r1": 52,
+    "n_r2": 52
+   },
+   "正常": {
+    "rater1_no_rate": 0.553,
+    "rater2_no_rate": 0.553,
+    "n_r1": 38,
+    "n_r2": 38
+   }
+  },
+  "rater1_group_spread": 0.09100000000000003,
+  "rater2_group_spread": 0.03400000000000003,
+  "flag": false
+ }
+}

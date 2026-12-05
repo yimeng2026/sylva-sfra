@@ -1,0 +1,35 @@
+{
+ "note": "本表为同一评审者盲化重测（intra-rater），非第二人独立评审（inter-rater）",
+ "row_level": {
+  "alpha_A": 0.0667,
+  "beta_B": 0.0,
+  "precision_back_out": 0.8402
+ },
+ "cluster_level": {
+  "A_papers": 34,
+  "B_papers": 16,
+  "A_papers_with_disagreement": 1,
+  "all_disagreements_same_paper": true,
+  "offending_pmid": [
+   "35941979"
+  ],
+  "alpha_cluster_ci95": [
+   0.0,
+   0.2
+  ],
+  "beta_cluster_ci95": [
+   0.0,
+   0.0
+  ],
+  "precision_cluster_ci95": [
+   0.7201,
+   0.9002
+  ]
+ },
+ "excluding_offending_paper": {
+  "alpha": 0.0,
+  "precision": 0.9002,
+  "A_rows_used": 42
+ },
+ "interpretation": "3/3 分歧集中于 PMID 35941979 一篇（候选 n=7 系表内其它计数）；A 层 34 篇中仅 1 篇有分歧，B 层 16 篇零翻转。三种估计并列报告：按行外推 84.0%（把单篇问题按行放大，偏悲观）；按论文聚类 bootstrap 95%CI 72.0%~90.0%；排除该篇后 90.0%（事后选择，属乐观上界，不可单独引用）。结论：精确率应报为 84%~90% 区间而非单一 90.0%；分歧并非随机散布，而是集中于一个可命名的失误模式（把表内其它计数列当作组样本量），该模式可写成显式复核规则。"
+}
