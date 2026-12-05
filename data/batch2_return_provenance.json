@@ -1,0 +1,16 @@
+{
+ "file": "batch2_return.pdf",
+ "sha256": "3a59df93c6f406eb844d50e9c09c617e1f0c4002d6b2c888c4f1627e1af0bd47",
+ "bytes": 352828,
+ "pages": 9,
+ "pdf_type": "text",
+ "language_hint": "cjk",
+ "producer_metadata": {
+  "Creator": "HeadlessChrome/127 (pdf-lib)",
+  "Title": "about:blank",
+  "AIGC_label_present": true
+ },
+ "document_own_footer": "注:本文部分内容由AI生成,无法确保真实准确,仅供参考",
+ "reviewer_disclosed": "本批与第一批同为一模型完成，且上下文可见第一批结果，请按协议归为 intra-rater 扩展",
+ "extraction": "analyze_pdf.py -> extract_content.py + extract_tables.py (pdf skill, local backend, validation passed)"
+}

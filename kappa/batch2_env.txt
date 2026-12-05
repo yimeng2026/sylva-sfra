@@ -1,0 +1,6 @@
+unique pmcids needed: 77
+sheet rows: 100 | context filled: 100
+layer counts: {'P': 13, 'C2': 26, 'B2': 16, 'A2': 45}
+provenance hits in sheet: 14
+wrote D:\SFRA\kappa\第二批_待勾表_100行.csv
+wrote D:\SFRA\kappa\内部_第二批映射表_请勿发给评审者.csv

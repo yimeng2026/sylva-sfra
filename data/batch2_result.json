@@ -1,0 +1,58 @@
+{
+ "rows_received": 100,
+ "unmatched": 0,
+ "labelled_comparable": 70,
+ "agreement": 0.8429,
+ "kappa": 0.6412,
+ "layers": {
+  "P": {
+   "n": 13,
+   "r2_no": 9,
+   "r2_yes": 4
+  },
+  "C2": {
+   "n": 26,
+   "r2_yes": 21,
+   "r2_unc": 3,
+   "r2_no": 2
+  },
+  "B2": {
+   "n": 16,
+   "r2_no": 16
+  },
+  "A2": {
+   "n": 45,
+   "r2_yes": 39,
+   "r2_unc": 4,
+   "r2_no": 2
+  }
+ },
+ "kappa_ci95": [
+  0.4526,
+  0.8175
+ ],
+ "confusion": {
+  "r1_no__r2_no": 16,
+  "r1_yes__r2_no": 11,
+  "r1_yes__r2_yes": 43
+ },
+ "prereg_verdict": "SUPPORTED",
+ "precision_pooled": {
+  "batch1_A_flips": 4,
+  "P_layer_flips_census": 9,
+  "P_layer_total": 14,
+  "A2_rate_no": 0.0488,
+  "A2_extrapolated_errors": 21.8,
+  "B2_flips_census": 0,
+  "errors_total": 34.8,
+  "precision": 0.8432,
+  "note": "B 层(61) 与 P 层已普查覆盖；仅 A2/C2 含抽样外推。若 precision 显著低于 0.90，须下调论文 headline。"
+ },
+ "behaviour": {
+  "rate_no": 0.3857,
+  "uncertain_used": 2,
+  "actual_n_given_in_notes": 66,
+  "vartype_tagged_in_notes": 83
+ },
+ "n_disagreements": 11
+}

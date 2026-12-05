@@ -1,0 +1,32 @@
+{
+ "rows": 100,
+ "Q1": {
+  "不确定": 7,
+  "否": 29,
+  "是": 64
+ },
+ "Q2": {
+  "不能": 44,
+  "能": 20
+ },
+ "cross_check": "PASS",
+ "manual_rows": [
+  "B2-001",
+  "B2-002",
+  "B2-003",
+  "B2-004",
+  "B2-090",
+  "B2-091",
+  "B2-092",
+  "B2-093",
+  "B2-094",
+  "B2-095",
+  "B2-096",
+  "B2-097",
+  "B2-098",
+  "B2-099",
+  "B2-100"
+ ],
+ "manual_reason": "table extractor split these 15 rows across cells; read from the PDF text stream and verified against the reviewer's own totals",
+ "provenance": "PDF e5198556-5494-4dc4-a642-edef1994bd80.pdf, 9 pages, text layer"
+}

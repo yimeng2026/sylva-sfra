@@ -1,0 +1,12 @@
+﻿编号,层,PMID,期刊,均值,候选n,配对方式,rater1,rater2,provenance_hit,备注
+B2-001,P,35941979,Biomed Res Int,90.2,7,table,是,否,n==int(SD),n=7 疑为 SD 整数部分（7.1/7.5/7.7）；表内无组 n，需查全文 〔解析补记：原表该行被拆行，据文本流判读〕
+B2-008,P,35941979,Biomed Res Int,91.2,7,table,是,否,n==int(SD),n=7为SD整数部分（6.4/7.5/7.7）；需查全文
+B2-009,P,35782066,Biomed Res Int,49.97,47,table,是,否,n==int(mean),n=47为同行均值47.39的整数部分；需查全文
+B2-011,P,35782066,Biomed Res Int,57.48,47,table,是,否,n==int(mean),n=47为同行均值47.39的整数部分；需查全文
+B2-015,P,36060658,Comput Math Methods Med,44.83,55,table,是,否,n==int(mean),n=55为同行均值55.10的整数部分；需查全文
+B2-023,P,36060658,Comput Math Methods Med,54.1,55,table,是,否,n==int(mean),n=55为同行均值55.10的整数部分；需查全文
+B2-046,A2,35941979,Biomed Res Int,66.2,7,table,是,否,,n=7为SD整数部分（10.4/8.6）；需查全文
+B2-047,A2,35782066,Biomed Res Int,47.39,47,table,是,否,,n=47为本行均值47.39的整数部分；需查全文
+B2-055,P,36060658,Comput Math Methods Med,94.1,55,table,是,否,n==int(mean),n=55为同行均值55.10的整数部分；需查全文
+B2-056,P,35782066,Biomed Res Int,50.48,47,table,是,否,n==int(mean),n=47为同行均值47.39的整数部分；需查全文
+B2-095,P,35782066,Biomed Res Int,53.67,47,table,是,否,n==int(mean),n=47 为同行均值 47.39 的整数部分；需查全文 〔解析补记：原表该行被拆行，据文本流判读〕
