@@ -1,0 +1,74 @@
+{
+ "seven_uncertain_rows": [
+  {
+   "rid": "B2-005",
+   "v1n": "85",
+   "v2n": 85,
+   "method": "caption_unique",
+   "reviewer_hypothesis": 85,
+   "match": true
+  },
+  {
+   "rid": "B2-038",
+   "v1n": "30",
+   "v2n": 30,
+   "method": "caption_unique",
+   "reviewer_hypothesis": 30,
+   "match": true
+  },
+  {
+   "rid": "B2-039",
+   "v1n": "50",
+   "v2n": 50,
+   "method": "caption_unique",
+   "reviewer_hypothesis": 50,
+   "match": true
+  },
+  {
+   "rid": "B2-058",
+   "v1n": "18",
+   "v2n": 18,
+   "method": "caption_unique",
+   "reviewer_hypothesis": 18,
+   "match": true
+  },
+  {
+   "rid": "B2-060",
+   "v1n": "85",
+   "v2n": 85,
+   "method": "caption_unique",
+   "reviewer_hypothesis": 85,
+   "match": true
+  },
+  {
+   "rid": "B2-066",
+   "v1n": "85",
+   "v2n": 85,
+   "method": "caption_unique",
+   "reviewer_hypothesis": 85,
+   "match": true
+  },
+  {
+   "rid": "B2-078",
+   "v1n": "50",
+   "v2n": 50,
+   "method": "caption_unique",
+   "reviewer_hypothesis": 50,
+   "match": true
+  }
+ ],
+ "caption_matches_reviewer_hypothesis": "7/7",
+ "corpus": {
+  "papers": 285,
+  "mean_sd_cells": 7283,
+  "attested_n": 2838,
+  "refused": 4445,
+  "method_mix": {
+   "column_header": 1541,
+   "no_attested_n": 4445,
+   "row_label": 824,
+   "caption_unique": 473
+  },
+  "residual_n_equals_sd": 20
+ }
+}

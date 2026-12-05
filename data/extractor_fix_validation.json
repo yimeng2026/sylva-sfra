@@ -1,0 +1,20 @@
+{
+ "classes": {
+  "v1_correct": 64,
+  "v1_wrong": 29,
+  "no_n_column": 7
+ },
+ "gold_known": 78,
+ "v1_hit": 64,
+ "v2_hit": 34,
+ "v2_wrong": 0,
+ "v2_refused": 56,
+ "v2_no_row": 0,
+ "no_n_rows_refused_correctly": 0,
+ "no_n_rows_still_guessed": 7,
+ "v2_coverage_rows": 44,
+ "total_rows": 100,
+ "v1_accuracy": 0.8205,
+ "v2_accuracy": 0.4359,
+ "v2_precision_when_committing": 1.0
+}
