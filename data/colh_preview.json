@@ -1,0 +1,32 @@
+{
+ "layer": "column_header (high-reliability source)",
+ "rows": 50,
+ "auto_redflags_candidate_n": 19,
+ "redflags_source_reliable_both_AIs_say_yes": 16,
+ "precision_source_x_arith_UPPER_BOUND": 0.842,
+ "source_reliability_both_yes": 44,
+ "source_reliability_rate": 0.88,
+ "headline_84_3_replicated": true,
+ "caveat": "84.2% is source×arith UPPER bound; NOT yet purified for variable-integer (likely many continuous: means like 30.39/48.1/46.38/19.55). Human var-type on the 19 flagged rows needed for the true lower bound.",
+ "flagged_ids": [
+  "V3-003",
+  "V3-005",
+  "V3-007",
+  "V3-010",
+  "V3-021",
+  "V3-028",
+  "V3-029",
+  "V3-033",
+  "V3-034",
+  "V3-037",
+  "V3-038",
+  "V3-040",
+  "V3-042",
+  "V3-043",
+  "V3-044",
+  "V3-046",
+  "V3-047",
+  "V3-048",
+  "V3-050"
+ ]
+}
