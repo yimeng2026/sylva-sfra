@@ -60,7 +60,7 @@
 结果已并入 `paper/GRIM-human-verified-evaluation.md` §3.5（含表）+ 讨论第 2 点 + 结论 + 局限。
 
 ## 7. 参考文献 DOI 复核（本轮附带成果）
-全部 17 条 DOI 经 CrossRef 逐条解析、标题/期刊/卷页匹配。**纠正两处极易出错的引用**：
+**16 条引用 DOI** 逐条经 CrossRef 解析、标题/期刊/卷页匹配通过。**另验证 2 个"凭印象的常见误引 DOI"解析为他人论文并予以排除**：
 - GRIM 正式版：`10.1177/1948550616673876`，SPPS 8(4):363–369（常被误引的 `...16683016` 实为另一篇"Breadwinner Bonus and Caregiver Penalty"）。
 - statcheck 2016：`10.3758/s13428-015-0664-2`，BRM 48(4):1205–1226（`...015-0576-1` 实为认知反思测验一文）。
 - GRIMMER `10.7287/peerj.preprints.2400v1`、SPRITE `10.7287/peerj.preprints.26968v1`、GRIM 预印本 `10.7287/peerj.preprints.2064v1`、Weibel RIA `10.1002/jrsm.1599`、Bordewijk `10.1016/j.jclinepi.2021.05.012`、TrialMind `10.1038/s41746-025-01840-7`、Au `10.1016/j.jclinepi.2025.111672`、Mol TRACT `10.1186/s41073-023-00130-8`、Ioannidis `10.1111/anae.15297`、PRISMA `10.1136/bmj.n71`、GRADE `10.1136/bmj.39489.470347.AD`、Baker `10.1038/540151a`、Nuijten & Wicherts 2024 `10.1177/25152459241258945`、INSPECT-SR `10.1101/2025.09.03.25334905` — 全部解析成功。
