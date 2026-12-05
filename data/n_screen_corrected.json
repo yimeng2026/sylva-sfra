@@ -1,0 +1,50 @@
+{
+ "correction_note": "previous script divided by all 877 rows and printed 0.627; correct denominator is the 611 GRIM-flag rows",
+ "flag_population": {
+  "total": 611,
+  "true": 550,
+  "false": 61
+ },
+ "precision_as_verified": 0.9002,
+ "provenance_hits": {
+  "in_true_flags": 16,
+  "in_false_flags": 6
+ },
+ "precision_if_all_true_flag_hits_are_errors": 0.874,
+ "by_pairing_mode": {
+  "row": {
+   "rows": 356,
+   "provenance_hit": 3
+  },
+  "table": {
+   "rows": 255,
+   "provenance_hit": 19
+  }
+ },
+ "top_papers_with_hits": [
+  [
+   "35782066",
+   5
+  ],
+  [
+   "35941979",
+   3
+  ],
+  [
+   "36060658",
+   3
+  ],
+  [
+   "35726226",
+   2
+  ],
+  [
+   "36247849",
+   2
+  ],
+  [
+   "41267796",
+   1
+  ]
+ ]
+}

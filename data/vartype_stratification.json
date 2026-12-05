@@ -1,0 +1,61 @@
+{
+ "n_rows": 64,
+ "by_variable_type": {
+  "integer": {
+   "n": 38,
+   "incompat_rate": 0.7105,
+   "by_group": {
+    "撤稿": 0.6786,
+    "正常": 0.8
+   },
+   "group_ns": {
+    "撤稿": 28,
+    "正常": 10
+   }
+  },
+  "continuous": {
+   "n": 24,
+   "incompat_rate": 0.75,
+   "by_group": {
+    "撤稿": 0.7,
+    "正常": 0.7857
+   },
+   "group_ns": {
+    "撤稿": 10,
+    "正常": 14
+   }
+  },
+  "unknown": {
+   "n": 1,
+   "incompat_rate": 1.0,
+   "by_group": {
+    "撤稿": 1.0
+   },
+   "group_ns": {
+    "撤稿": 1
+   }
+  },
+  "unstated": {
+   "n": 1,
+   "incompat_rate": 0.0,
+   "by_group": {
+    "撤稿": 0.0
+   },
+   "group_ns": {
+    "撤稿": 1
+   }
+  }
+ },
+ "integer_vs_continuous": {
+  "integer_n": 38,
+  "integer_incompat": 0.7105,
+  "continuous_n": 24,
+  "continuous_incompat": 0.75,
+  "integer_retracted_incompat": 0.6786,
+  "integer_clean_incompat": 0.8
+ },
+ "integer_only_paper_auc": 0.4196,
+ "integer_only_pairs": 56,
+ "integer_only_papers": 33,
+ "caveat": "样本仅来自 120 行抽样，integer 子集 n=38、可分层论文 33 篇；此分层为人工标注，优于此前关键词猜测，但统计功效仍低，不足以改变 KILL=FAIL 的结论方向。"
+}

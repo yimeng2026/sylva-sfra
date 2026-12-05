@@ -1,0 +1,113 @@
+{
+ "note": "rater-2 declared as an independent second reviewer; independence assessed from data, not assumed",
+ "inter_rater": {
+  "comparable_rows": 90,
+  "agreement": 0.9556,
+  "kappa": 0.9111,
+  "ci95": [
+   0.8193,
+   0.9778
+  ],
+  "confusion": {
+   "r1_yes__r2_yes": 41,
+   "r1_no__r2_no": 45,
+   "r1_yes__r2_no": 4
+  },
+  "n_disagreements": 4
+ },
+ "vs_previous_retest": {
+  "rows": 120,
+  "agreement": 0.9917,
+  "kappa": 0.9832,
+  "ci95": [
+   0.9485,
+   1.0
+  ],
+  "n_diffs": 1
+ },
+ "independence": {
+  "retest_disagreements": [
+   "R036",
+   "R053",
+   "R056"
+  ],
+  "rater2_disagreements": [
+   "R033",
+   "R036",
+   "R053",
+   "R056"
+  ],
+  "overlap": [
+   "R036",
+   "R053",
+   "R056"
+  ],
+  "new_in_rater2": [
+   "R033"
+  ]
+ },
+ "precision_backout_rater2": {
+  "alpha": 0.0889,
+  "beta": 0.0,
+  "precision": 0.8201,
+  "papers_with_disagreement": {
+   "35782066": 1,
+   "35941979": 3
+  }
+ },
+ "disagreements": [
+  {
+   "rid": "R033",
+   "layer": "A",
+   "pmid": "35782066",
+   "journal": "Biomed Res Int",
+   "mean": "50.48",
+   "n": "47",
+   "rater1": "是",
+   "rater2": "否",
+   "note": "n=47 未在表头/行标签出现（疑为均值 47.09 误提）；实际 n 需查全文"
+  },
+  {
+   "rid": "R036",
+   "layer": "A",
+   "pmid": "35941979",
+   "journal": "Biomed Res Int",
+   "mean": "76.5",
+   "n": "7",
+   "rater1": "是",
+   "rater2": "否",
+   "note": "n=7 为表内其他数字；实际 n 需查全文"
+  },
+  {
+   "rid": "R053",
+   "layer": "A",
+   "pmid": "35941979",
+   "journal": "Biomed Res Int",
+   "mean": "81.8",
+   "n": "7",
+   "rater1": "是",
+   "rater2": "否",
+   "note": "n=7 为表内其他数字；实际 n 需查全文"
+  },
+  {
+   "rid": "R056",
+   "layer": "A",
+   "pmid": "35941979",
+   "journal": "Biomed Res Int",
+   "mean": "92.8",
+   "n": "7",
+   "rater1": "是",
+   "rater2": "否",
+   "note": "n=7 为表内其他数字；实际 n 需查全文"
+  }
+ ],
+ "diffs_vs_retest": [
+  {
+   "rid": "R033",
+   "layer": "A",
+   "retest": "是",
+   "rater2": "否",
+   "note": "n=47 未在表头/行标签出现（疑为均值 47.09 误提）；实际 n 需查全文"
+  }
+ ]
+}

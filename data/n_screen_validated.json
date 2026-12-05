@@ -1,0 +1,11 @@
+{
+ "screen_caught": 2,
+ "true_flags": 550,
+ "total_flags": 877,
+ "precision_as_verified": 0.6271,
+ "true_flags_with_n_provenance_hit": 16,
+ "false_flags_with_n_provenance_hit": 16,
+ "precision_if_all_provenance_hits_are_errors": 0.6089,
+ "rejected_metric": "n not attested as group size (84.6% of true flags vs 89.0% of false flags: non-discriminative)",
+ "DEPRECATED": "WRONG DENOMINATOR: this file divided by all 877 rows and reported precision 0.627. Precision must be computed over the 611 GRIM-flag rows. Superseded by n_screen_corrected.json. Kept only as an audit trail; do not cite."
+}

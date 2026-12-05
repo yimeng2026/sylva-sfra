@@ -1,0 +1,5 @@
+{
+ "conservative_precision_lower_bound": 0.1358,
+ "true_flags_with_n_concern": 467,
+ "DEPRECATED": "Non-discriminative metric 'n not attested' used as if it were a defect (84.6% of true flags vs 89.0% of false flags) and a wrong denominator produced precision lower bound 0.136. Both are invalid. Superseded by n_screen_corrected.json."
+}

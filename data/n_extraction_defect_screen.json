@@ -1,0 +1,117 @@
+{
+ "all_rows": {
+  "n not attested as group size": 756,
+  "n==int(another mean)": 27,
+  "clean": 119,
+  "n==int(SD of neighbour)": 7
+ },
+ "by_rater1_verdict": {
+  "false_flag": {
+   "n not attested as group size": 291,
+   "TOTAL": 327,
+   "clean": 36,
+   "n==int(another mean)": 14,
+   "n==int(SD of neighbour)": 4
+  },
+  "true_flag": {
+   "n not attested as group size": 465,
+   "TOTAL": 550,
+   "n==int(another mean)": 13,
+   "clean": 83,
+   "n==int(SD of neighbour)": 3
+  }
+ },
+ "rate_among_true_flags": {
+  "n==int(SD of neighbour)": 0.0055,
+  "n==int(another mean)": 0.0236,
+  "n not attested as group size": 0.8455,
+  "clean": 0.1509
+ },
+ "rate_among_false_flags": {
+  "n==int(SD of neighbour)": 0.0122,
+  "n==int(another mean)": 0.0428,
+  "n not attested as group size": 0.8899,
+  "clean": 0.1101
+ },
+ "examples": {
+  "n not attested as group size": [
+   {
+    "no": "1",
+    "pmid": "36718494",
+    "mean": 46.92,
+    "n": 150,
+    "verdict": "0",
+    "ctx": "46.92 ± 10.19 || Age (year) | 46.92 ± 10.19 | 46.81 ± 10.45 | 0.927"
+   },
+   {
+    "no": "2",
+    "pmid": "36718494",
+    "mean": 46.81,
+    "n": 150,
+    "verdict": "0",
+    "ctx": "46.81 ± 10.45 || Age (year) | 46.92 ± 10.19 | 46.81 ± 10.45 | 0.927"
+   },
+   {
+    "no": "3",
+    "pmid": "36718494",
+    "mean": 32.21,
+    "n": 150,
+    "verdict": "0",
+    "ctx": "32.21 ± 5.01 || Self‐rating depression scale | 32.21 ± 5.01 | 28.23 ± 4.98 | 6.899 | &lt;0.001"
+   }
+  ],
+  "n==int(another mean)": [
+   {
+    "no": "18",
+    "pmid": "41267796",
+    "mean": 22.29,
+    "n": 20,
+    "verdict": "1",
+    "ctx": "22.29 ± 5.28 || BMI (kg/m 2 ) | 22.29 ± 5.28 | 20.29 ± 3.96 | 1.71 | (−1.27–4.70) | 0.252"
+   },
+   {
+    "no": "88",
+    "pmid": "35224090",
+    "mean": 1.77,
+    "n": 1,
+    "verdict": "0",
+    "ctx": "1.77 ± 0.6812 || ASA classification | 1.77 ± 0.6812 | 1.73 ± 0.64.12 | 0.846"
+   },
+   {
+    "no": "128",
+    "pmid": "34867115",
+    "mean": 9.21,
+    "n": 24,
+    "verdict": "0",
+    "ctx": "9.21 ± 3.3 || Treatment group | 24 | 9.21 ± 3.3 | 24.7 ± 4.9 | 18.63"
+   }
+  ],
+  "n==int(SD of neighbour)": [
+   {
+    "no": "267",
+    "pmid": "35685657",
+    "mean": 9.82,
+    "n": 3,
+    "verdict": "0",
+    "ctx": "9.82 ± 3.96 || GAD-7 | 9.82 ± 3.96 | 10.24 ± 4.27 | −5.10 | 0.611"
+   },
+   {
+    "no": "524",
+    "pmid": "35941979",
+    "mean": 91.2,
+    "n": 7,
+    "verdict": "1",
+    "ctx": "91.2 ± 6.4 || Left leg support | Front | 84.7 ± 7.5 | 91.2 ± 6.4 | −8.26 | 0.01"
+   },
+   {
+    "no": "525",
+    "pmid": "35941979",
+    "mean": 76.5,
+    "n": 7,
+    "verdict": "1",
+    "ctx": "76.5 ± 7.7 || Outer front | 76.5 ± 7.7 | 82.3 ± 5.5 | −11.34 | 0.01"
+   }
+  ]
+ },
+ "DEPRECATED": "Non-discriminative metric 'n not attested' used as if it were a defect (84.6% of true flags vs 89.0% of false flags) and a wrong denominator produced precision lower bound 0.136. Both are invalid. Superseded by n_screen_corrected.json."
+}
